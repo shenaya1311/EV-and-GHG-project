@@ -3,6 +3,7 @@ import pandas as pd
 def read_EV_table(filename):
     '''
     Reads file which contains data on Electric Vehicles and turns it into a DataFrame.
+    @filename -- file to be read
     '''
     file = pd.read_csv(filename, sep = ";")
     df = pd.DataFrame()
@@ -16,6 +17,7 @@ def read_EV_table(filename):
 def get_data_info(df):
     '''
     Gives information on the data read from read_EV_table function.
+    @ df -- dataframe
     '''
     print(df.shape)
     print()
@@ -27,9 +29,9 @@ def get_data_info(df):
 
 def cleanup_data(df):
     '''
-    Changes dtypes and adds NaN to missing values to df from read_EV_table function.
-    Adds together columns vehicle1 and vehicle2 to correctly represent data.
-    Years becomes separate columns.
+    Changes dtypes and adds NaN to missing values; adds together columns vehicle1 and vehicle2 to correctly represent data; separates period column into year columns.
+    @df -- dataframe gathered from read_EV_table function
+    Output is a new dataframe.
     '''
     df = df.copy()
 
@@ -57,4 +59,3 @@ def row_to_column(df):
 
 data = read_EV_table('86361NED_TypedDataSet_20261122164439.csv')
 clean = cleanup_data(data)
-correct = row_to_column(clean)
