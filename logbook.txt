@@ -1,3 +1,4 @@
 Date;Work performed;Problems encountered;Learned;Resources
 25-11-2026;Added data_table_86361.py to cleanup data of table 86361;;;
 29-11-2026;Added two new .py files: data_table_84918.py and data_table_85347.py / Made small changes to data_table_86361.py / Added new function properties_dataset.py to assign column properties in all 3 tables;properties_dataset.py doesn't fully work yet. some problems with getting the correct properties wanted from file;how to read data from a file based on keyword;https://stackoverflow.com/questions/77605283/print-data-of-csv-file-after-specific-string-is-found
+1/12/2026;Solved previous problem with properties_dataset.py;previous function couldn't parse file as file has different sections with table properties;how to only read necessary number of lines for a section into dataframe and solve various Errors encountered;https://stackoverflow.com/questions/613183/how-do-i-sort-a-dictionary-by-value, docs on read_csv() and csv.reader()
