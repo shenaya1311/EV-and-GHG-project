@@ -1,0 +1,20 @@
+;Key;Title;Description
+0;A018928;Totaal motorvoertuigen;"Gemotoriseerde voertuigen voor het wegverkeer.
+Hieronder vallen personenauto's, bedrijfsmotorvoertuigen (bestelauto's, vrachtauto's, trekkers, speciale voertuigen, bussen), motorfietsen en voertuigen met een bromfietskenteken.
+Op rails rijdende voertuigen en fietsen met trapondersteuning vallen hier niet onder."
+1;A018943;Personenauto's;"Motorvoertuigen voor personenvervoer over de weg, exclusief brom-  en motorfietsen, met maximaal negen zitplaatsen (met inbegrip van de bestuurdersplaats).
+
+Hieronder vallen:
+a) personenauto's
+b) bestelwagens ontworpen voor en voornamelijk gebruikt voor het vervoer van reizigers
+c) taxi's
+d) huurauto's
+e) ziekenwagens
+f) campers.
+Lichte wegvoertuigen voor goederenvervoer over de weg, touringcars, autobussen en minibussen vallen hier niet onder.
+Het begrip personenauto omvat ook taxi's en huurauto's met minder dan tien zitplaatsen. Vanaf 1 mei 2009 worden campers gekentekend als personenauto of als bus afhankelijk van het aantal zitplaatsen. Vóór die datum zijn campers geregistreerd als speciale voertuigen."
+2;A018944;Motorfietsen;Voertuigen voor het wegverkeer op twee, drie of vier wielen met een onbeladen gewicht van maximaal 400 kg. Dergelijke motorvoertuigen met een cilinderinhoud van meer dan 50 cm³ vallen hieronder, alsook motorvoertuigen met een cilinderinhoud van minder dan 50 cm³ die niet aan de definitie van bromfiets beantwoorden.
+3;A018934;Voertuigen met bromfietskenteken;Voertuigen met een geldig Nederlands bromfietskenteken en toegelaten tot deelname aan het verkeer op de openbare weg. Het totaal van alle snorfietsen, bromfietsen, brommobielen en overige voertuigen met bromfietskenteken (zoals bromfiets-quads, bakbromfietsen en 3-wielige brommers). Exclusief gehandicapten-voertuigen.
+4;A051769;Lichte bedrijfsvoertuigen;Lichte motorvoertuigen ingericht voor het vervoer van goederen, voor het uitvoeren van bijzondere doeleinden. Hieronder vallen de bestelauto's en de lichte speciale voertuigen.
+5;A051770;Zware bedrijfsvoertuigen;Zware motorvoertuigen ingericht voor het vervoer van goederen, voor het uitvoeren van bijzondere doeleinden of voor het trekken van opleggers. Hieronder vallen de vrachtauto's (excl. trekker voor oplegger), trekkers voor oplegger en de zware speciale voertuigen.
+6;A018940;Bussen;Motorvoertuigen voor personenvervoer over de weg met meer dan negen zitplaatsen (met inbegrip van de bestuurdersplaats).

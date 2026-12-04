@@ -1,0 +1,49 @@
+,vehicle_sort,period,total_amount_vehicles,category
+0,A019276,2020,6760018.0,Brandstof: benzine
+1,A019276,2021,6851373.0,Brandstof: benzine
+2,A019276,2022,6897607.0,Brandstof: benzine
+3,A019276,2023,6865620.0,Brandstof: benzine
+4,A019276,2024,6817884.0,Brandstof: benzine
+5,A019276,2025,6719846.0,Brandstof: benzine
+6,A019275,2020,1142613.0,Brandstof: diesel
+7,A019275,2021,1020064.0,Brandstof: diesel
+8,A019275,2022,928498.0,Brandstof: diesel
+9,A019275,2023,811144.0,Brandstof: diesel
+10,A019275,2024,701783.0,Brandstof: diesel
+11,A019275,2025,601918.0,Brandstof: diesel
+12,A041293,2020,104869.0,Brandstof: volledig elektrisch (FEV)
+13,A041293,2021,172188.0,Brandstof: volledig elektrisch (FEV)
+14,A041293,2022,243577.0,Brandstof: volledig elektrisch (FEV)
+15,A041293,2023,328315.0,Brandstof: volledig elektrisch (FEV)
+16,A041293,2024,442550.0,Brandstof: volledig elektrisch (FEV)
+17,A041293,2025,566226.0,Brandstof: volledig elektrisch (FEV)
+18,A052778,2020,206793.0,Brandstof: hybride elektrisch (HEV)
+19,A052778,2021,257468.0,Brandstof: hybride elektrisch (HEV)
+20,A052778,2022,345332.0,Brandstof: hybride elektrisch (HEV)
+21,A052778,2023,439331.0,Brandstof: hybride elektrisch (HEV)
+22,A052778,2024,542843.0,Brandstof: hybride elektrisch (HEV)
+23,A052778,2025,675030.0,Brandstof: hybride elektrisch (HEV)
+24,A041294,2020,91601.0,Brandstof: plug-inhybride (PHEV)
+25,A041294,2021,98256.0,Brandstof: plug-inhybride (PHEV)
+26,A041294,2022,137973.0,Brandstof: plug-inhybride (PHEV)
+27,A041294,2023,187248.0,Brandstof: plug-inhybride (PHEV)
+28,A041294,2024,265198.0,Brandstof: plug-inhybride (PHEV)
+29,A041294,2025,374738.0,Brandstof: plug-inhybride (PHEV)
+30,A027841,2020,101519.0,Brandstof: Liquefied Petroleum Gas (LPG)
+31,A027841,2021,94716.0,Brandstof: Liquefied Petroleum Gas (LPG)
+32,A027841,2022,91445.0,Brandstof: Liquefied Petroleum Gas (LPG)
+33,A027841,2023,90272.0,Brandstof: Liquefied Petroleum Gas (LPG)
+34,A027841,2024,88853.0,Brandstof: Liquefied Petroleum Gas (LPG)
+35,A027841,2025,85349.0,Brandstof: Liquefied Petroleum Gas (LPG)
+36,A069764,2020,9664.0,Brandstof: aardgas
+37,A069764,2021,9237.0,Brandstof: aardgas
+38,A069764,2022,8853.0,Brandstof: aardgas
+39,A069764,2023,8146.0,Brandstof: aardgas
+40,A069764,2024,7498.0,Brandstof: aardgas
+41,A069764,2025,6785.0,Brandstof: aardgas
+42,A069763,2020,3611.0,Brandstof: overig
+43,A069763,2021,3939.0,Brandstof: overig
+44,A069763,2022,4145.0,Brandstof: overig
+45,A069763,2023,4322.0,Brandstof: overig
+46,A069763,2024,4349.0,Brandstof: overig
+47,A069763,2025,4332.0,Brandstof: overig

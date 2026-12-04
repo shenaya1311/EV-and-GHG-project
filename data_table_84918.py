@@ -1,4 +1,6 @@
 import pandas as pd
+import sys
+import csv
 
 def read_bio_data(filename):
     '''
@@ -14,7 +16,7 @@ def read_bio_data(filename):
     df["relative fossil fuel"] = file["VermedenVerbruikRelatief_2"]
     df["CO2 emission"] = file["VermedenEmissie_3"]
     df["relative CO2 emission"] = file["VermedenEmissieRelatief_4"]
-    df["type of (bio)-energy"] = file["BronTechniek"]
+    df["type of (bio)energy"] = file["BronTechniek"].astype(str).str.strip()
     df["energy application"] = "Transport"
 
     return df
@@ -51,5 +53,18 @@ def cleanup_bio_data(df):
 
 data = read_bio_data("84918NED_TypedDataSet_20261122155252.csv")
 clean = cleanup_bio_data(data)
-print(clean.head())
-get_data_info(clean)
+
+if len(sys.argv) > 2:
+    input_file = sys.argv[1]
+    output_file = sys.argv[2]
+
+    # merge input_file based on column
+    df_input = pd.read_csv(input_file, sep = ";", skipinitialspace = True)
+    df_input["Key"] = df_input["Key"].astype(str).str.strip()
+    df_input["Title"] = df_input["Title"].astype(str).str.strip()
+    merged = clean.merge(df_input[["Key", "Title"]], left_on = "type of (bio)energy", right_on = "Key", how = "left")
+    merged = merged.rename(columns = {"Title": "category"}).drop(columns = "Key")
+    merged.to_csv(output_file, quoting = csv.QUOTE_NONNUMERIC)
+    print(f"Saved to {output_file}")
+else:
+    print(f"Failed to save. Provide CSV filename: python data_table_84918.py name-of-output-file.csv")

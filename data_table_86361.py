@@ -1,4 +1,5 @@
 import pandas as pd
+import sys
 
 def read_EV_table(filename):
     '''
@@ -59,3 +60,18 @@ def row_to_column(df):
 
 data = read_EV_table('86361NED_TypedDataSet_20261122164439.csv')
 clean = cleanup_data(data)
+
+if len(sys.argv) > 2:
+    input_file = sys.argv[1]
+    output_file = sys.argv[2]
+
+    # merge input_file based on column
+    df_input = pd.read_csv(input_file, sep = ";", skipinitialspace = True)
+    df_input["Key"] = df_input["Key"].astype(str).str.strip()
+    df_input["Title"] = df_input["Title"].astype(str).str.strip()
+    merged = clean.merge(df_input[["Key", "Title"]], left_on = "vehicle_sort", right_on = "Key", how = "left")
+    merged = merged.rename(columns = {"Title": "category"}).drop(columns = "Key")
+    merged.to_csv(output_file)
+    print(f"Saved to {output_file}")
+else:
+    print(f"Failed to save. Provide CSV filename: python data_table_86361.py name-of-output-file.csv")
