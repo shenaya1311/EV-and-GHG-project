@@ -1,4 +1,5 @@
 import pandas as pd
+import sys
 
 def read_emission_file(filename):
     '''
@@ -49,7 +50,29 @@ def cleanup_emission_data(df):
 
     return df
 
+def row_to_column(df):
+    '''
+    Turns values in row into columns by pivoting.
+    '''
+    df = df.copy()
+
+    pivot = df.pivot(index = "vehicle_sort", columns = "period", values = "total_amount_vehicles")
+    return pivot
+
 data = read_emission_file("85347NED_TypedDataSet_20261122154933.csv")
 clean = cleanup_emission_data(data)
-print(clean.head())
-get_data_info(clean)
+
+if len(sys.argv) > 2:
+    input_file = sys.argv[1]
+    output_file = sys.argv[2]
+
+    # merge input_file based on column
+    df_input = pd.read_csv(input_file, sep = ";", skipinitialspace = True)
+    df_input["Key"] = df_input["Key"].astype(str).str.strip()
+    df_input["Title"] = df_input["Title"].astype(str).str.strip()
+    merged = clean.merge(df_input[["Key", "Title"]], left_on = "vehicle_type", right_on = "Key", how = "left")
+    merged = merged.rename(columns = {"Title": "category"}).drop(columns = "Key")
+    merged.to_csv(output_file)
+    print(f"Saved to {output_file}")
+else:
+    print(f"Failed to save. Provide CSV filename: python data_table_85437.py name-of-output-file.csv")
