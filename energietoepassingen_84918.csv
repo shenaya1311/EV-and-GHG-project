@@ -1,0 +1,7 @@
+"";"Key";"Title";"Description"
+0;"E007022 ";"Totaal energietoepassingen";""
+1;"E006607 ";"Elektriciteit";"Stroom van elektronen die wordt gebruikt om bijvoorbeeld lampen te laten branden of wasmachines te laten draaien. Elektronen zijn elementaire deeltjes in een atoom met een negatieve lading, die door een spanningsverschil gaan stromen."
+2;"E006608 ";"Warmte";"Alle verbruik van energie anders dan voor elektriciteit en vervoer.
+In de praktijk gaat het vooral om warmte, maar het kan ook gaan om het verbruik van energie voor de aandrijving van machines, zoals bijvoorbeeld tractoren, vissersboten en mobiele werktuigen in de bouw."
+3;"E007028 ";"Vervoer";"Vervoer over weg, spoor, water en lucht.
+Het gebruik van brandstoffen in vissersboten, tractoren en mobiele werktuigen in de bouw valt niet onder vervoer, maar onder warmte. Dit volgt uit definities in internationale energiestatistieken."

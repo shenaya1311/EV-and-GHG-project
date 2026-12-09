@@ -1,0 +1,69 @@
+,ID,Position,ParentID,Type,Key,Title,Description,ReleasePolicy,Datatype,Unit,Decimals,Default
+0,0,0.0,,Dimension,Voertuigtype,Voertuigtype,,,,,,
+1,1,1.0,,TimeDimension,Perioden,Perioden,,True,,,,
+2,2,,,TopicGroup,,Emissies,"De feitelijke emissies naar lucht door mobiele bronnen op of boven Nederlands grondgebied 
+ 
+Het betreft de emissies door het verbranden van (motor)brandstoffen, de emissies door verdamping van brandstof en ladingresten (VOS) en de PM10- en PM2,5-emissies door de slijtage van banden, remvoeringen en wegdek. De emissies zijn berekend door vermenigvuldiging van activiteitsgegevens, zoals voertuigkilometers met de emissiefactor.",,,,,
+3,3,2.0,2.0,Topic,KooldioxideCO2_1,Kooldioxide (CO2),"CO2 ontstaat vooral bij verbranding van de koolstof in brandstoffen. 
+Het is een broeikasgas (veroorzaakt opwarming van de aarde).",,Double,mln kg,0.0,Missing
+4,4,3.0,2.0,Topic,DistikstofoxideN2O_2,Distikstofoxide (N2O),"Distikstofoxide (= lachgas). N2O ontstaat bij allerlei chemische omzettingsprocessen, met name in de landbouw door denitrificatieprocessen bij mest en kunstmest en verder onder andere bij de productie van kunstmest en verder onder andere bij de productie van salpeterzuur en in autokatalysatoren. Het is een broeikasgas (veroorzaakt opwarming van de aarde).
+
+N2O ontstaat bij mobiele bronnen vooral in de opwarmfase van autokatalysatoren door onvolledige omzetting van stikstofoxiden (NOx) in stikstof (N2). ",,Double,mln kg,2.0,Missing
+5,5,4.0,2.0,Topic,MethaanCH4_3,Methaan (CH4),"Methaan (= aardgas). CH4 ontstaat onder andere door onvolledige verbranding van brandstoffen, lekkage van het aardgasnet en door vergisting. 
+Methaan is een broeikasgas (veroorzaakt opwarming van de aarde).",,Double,mln kg,2.0,Missing
+6,6,5.0,2.0,Topic,KoolmonoxideCO_4,Koolmonoxide (CO),"CO ontstaat vooral door onvolledige verbranding van brandstof. 
+Het is een giftig gas (schadelijk voor de gezondheid); in hoge concentraties dodelijk.",,Double,mln kg,2.0,Missing
+7,7,6.0,2.0,Topic,NMVOS_5,NMVOS,"Vluchtige organische stoffen, exclusief methaan.
+Vluchtige organische stoffen ontstaan onder andere door onvolledige verbranding van brandstoffen en door verdamping van brandstoffen, koelmiddelen en ander chemische stoffen.
+van brandstoffen, koelmiddelen en ander chemische stoffen. Daarnaast ontstaan VOS-emissies tijdens allerlei industriële processen. 
+Vluchtige organische stoffen spelen een rol bij de vorming van smog en zijn soms kankerverwekkend.",,Double,mln kg,2.0,Missing
+8,8,7.0,2.0,Topic,StikstofoxidenNOx_6,Stikstofoxiden (NOx),Nitrogen oxides (NOx) Stikstofoxiden worden in de motor gevormd door verbranding van stikstof uit de lucht. Ze veroorzaken verzuring en spelen een rol bij smogvorming.,,Double,mln kg,2.0,Missing
+9,9,8.0,2.0,Topic,RoetElementalCarbon_7,Roet (Elemental Carbon),"Roet ofwel Elemental Carbon bestaat uit koolstof met verbindingen zoals metalen en ontstaat bij de onvolledige verbranding van bijvoorbeeld diesel. Ook benzineauto's zorgen voor roet in de lucht. Roet kan worden gebruikt als indicator in aanvulling op fijnstof (PM10 en PM2,5).",,Double,mln kg,2.0,Missing
+10,10,9.0,2.0,Topic,PM10TotaalFijnStof_8,PM10 Totaal (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen.
+
+De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+PM10 (fijn stof) is het totaal van PM10 Verbranding (fijn stof) en PM10 Slijtage (fijn stof).",,Double,mln kg,2.0,Missing
+11,11,10.0,2.0,Topic,PM10VerbrandingFijnStof_9,PM10 Verbranding (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Verbranding betreft enkel de PM10 die vrijkomt bij verbranding van motorbrandstof.",,Double,mln kg,2.0,Missing
+12,12,11.0,2.0,Topic,PM10SlijtageFijnStof_10,PM10 Slijtage (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Slijtage betreft enkel de PM10 die vrijkomt door slijtage van wegdek, banden en remmen.",,Double,mln kg,2.0,Missing
+13,13,12.0,2.0,Topic,PM25TotaalFijnStof_11,PM2.5 Totaal (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+
+PM2.5 betreft de uitstoot door verbranding plus de uitstoot door slijtage van wegdek, banden en remmen.
+",,Double,mln kg,2.0,Missing
+14,14,13.0,2.0,Topic,PM25VerbrandingFijnStof_12,PM2.5 Verbranding (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Verbranding betreft enkel de PM2.5 die vrijkomt bij verbranding van motorbrandstof.",,Double,mln kg,2.0,Missing
+15,15,14.0,2.0,Topic,PM25SlijtageFijnStof_13,PM2.5 Slijtage (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Slijtage betreft enkel de PM2.5 die vrijkomt door slijtage van wegdek, banden en remmen.",,Double,mln kg,2.0,Missing
+16,16,15.0,2.0,Topic,AmmoniakNH3_14,Ammoniak (NH3),"Ammoniak (NH3). NH3 ontstaat vooral bij natuurlijke processen, maar ook, in mindere mate, bij de verbranding van brandstoffen en bij industriële processen. 
+De belangrijkste bron is natuurlijke mest. NH3 veroorzaakt verzuring van het milieu.",,Double,mln kg,2.0,Missing
+17,17,16.0,2.0,Topic,ZwaveldioxideSO2_15,Zwaveldioxide (SO2),SO2 wordt gevormd door de verbranding van de in brandstoffen aanwezige zwavel. Het veroorzaakt verzuring van het milieu.,,Double,mln kg,2.0,Missing
+18,18,,,TopicGroup,,Parkemissiefactoren,"De gemiddelde emissie per voertuigkilometer, per voertuigcategorie. Deze is gewogen naar aandelen van de verschillende voertuigklassen (= bouwjaren en gewichtsklassen) in de verkeersprestatie van de betreffende voertuigcategorie.",,,,,
+19,19,17.0,18.0,Topic,KooldioxideCO2_16,Kooldioxide (CO2),"CO2 ontstaat vooral bij verbranding van de koolstof in brandstoffen. 
+Het is een broeikasgas (veroorzaakt opwarming van de aarde).",,Double,gram/km,0.0,Missing
+20,20,18.0,18.0,Topic,DistikstofoxideN2O_17,Distikstofoxide (N2O),"Distikstofoxide (= lachgas). N2O ontstaat bij allerlei chemische omzettingsprocessen, met name in de landbouw door denitrificatieprocessen bij mest en kunstmest en verder onder andere bij de productie van kunstmest en verder onder andere bij de productie van salpeterzuur en in autokatalysatoren. 
+Het is een broeikasgas (veroorzaakt opwarming van de aarde).
+
+N2O ontstaat bij mobiele bronnen vooral in de opwarmfase van autokatalysatoren door onvolledige omzetting van stikstofoxiden (NOx) in stikstof (N2). ",,Double,gram/km,3.0,Missing
+21,21,19.0,18.0,Topic,MethaanCH4_18,Methaan (CH4),"Methaan (= aardgas). CH4 ontstaat onder andere door onvolledige verbranding van brandstoffen, lekkage van het aardgasnet en door vergisting. 
+Methaan is een broeikasgas (veroorzaakt opwarming van de aarde).",,Double,gram/km,3.0,Missing
+22,22,20.0,18.0,Topic,KoolmonoxideCO_19,Koolmonoxide (CO),"CO ontstaat vooral door onvolledige verbranding van brandstof. 
+Het is een giftig gas (schadelijk voor de gezondheid); in hoge concentraties dodelijk.",,Double,gram/km,2.0,Missing
+23,23,21.0,18.0,Topic,NMVOS_20,NMVOS,"Vluchtige organische stoffen, exclusief methaan.
+Vluchtige organische stoffen ontstaan onder andere door onvolledige verbranding van brandstoffen en door verdamping van brandstoffen, koelmiddelen en ander chemische stoffen.
+van brandstoffen, koelmiddelen en ander chemische stoffen. Daarnaast ontstaan VOS-emissies tijdens allerlei industriële processen. 
+Vluchtige organische stoffen spelen een rol bij de vorming van smog en zijn soms kankerverwekkend.",,Double,gram/km,2.0,Missing
+24,24,22.0,18.0,Topic,StikstofoxidenNOx_21,Stikstofoxiden (NOx),Nitrogen oxides (NOx) Stikstofoxiden worden in de motor gevormd door verbranding van stikstof uit de lucht. Ze veroorzaken verzuring en spelen een rol bij smogvorming.,,Double,gram/km,2.0,Missing
+25,25,23.0,18.0,Topic,RoetElementalCarbon_22,Roet (Elemental Carbon),"Roet ofwel Elemental Carbon bestaat uit koolstof met verbindingen zoals metalen en ontstaat bij de onvolledige verbranding van bijvoorbeeld diesel. Ook benzineauto's zorgen voor roet in de lucht. Roet kan worden gebruikt als indicator in aanvulling op fijnstof (PM10 en PM2,5).",,Double,gram/km,3.0,Missing
+26,26,24.0,18.0,Topic,PM10TotaalFijnStof_23,PM10 Totaal (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen.
+
+De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+PM10 (fijn stof) is het totaal van PM10 Verbranding (fijn stof) en PM10 Slijtage (fijn stof)
+",,Double,gram/km,3.0,Missing
+27,27,25.0,18.0,Topic,PM10VerbrandingFijnStof_24,PM10 Verbranding (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Verbranding betreft enkel de PM10 die vrijkomt bij verbranding van motorbrandstof.",,Double,gram/km,3.0,Missing
+28,28,26.0,18.0,Topic,PM10SlijtageFijnStof_25,PM10 Slijtage (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Slijtage betreft enkel de PM10 die vrijkomt door slijtage van wegdek, banden en remmen",,Double,gram/km,3.0,Missing
+29,29,27.0,18.0,Topic,PM25TotaalFijnStof_26,PM2.5 Totaal (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+
+PM2.5 betreft de uitstoot door verbranding plus de uitstoot door slijtage van wegdek, banden en remmen
+",,Double,gram/km,3.0,Missing
+30,30,28.0,18.0,Topic,PM25VerbrandingFijnStof_27,PM2.5 Verbranding (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Verbranding betreft enkel de PM2.5 die vrijkomt bij verbranding van motorbrandstof.",,Double,gram/km,3.0,Missing
+31,31,29.0,18.0,Topic,PM25SlijtageFijnStof_28,PM2.5 Slijtage (fijn stof),"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Slijtage betreft enkel de PM2.5 die vrijkomt door slijtage van wegdek, banden en remmen",,Double,gram/km,3.0,Missing
+32,32,30.0,18.0,Topic,AmmoniakNH3_29,Ammoniak (NH3),"Ammoniak (NH3). NH3 ontstaat vooral bij natuurlijke processen, maar ook, in mindere mate, bij de verbranding van brandstoffen en bij industriële processen. 
+De belangrijkste bron is natuurlijke mest. NH3 veroorzaakt verzuring van het milieu.",,Double,gram/km,3.0,Missing
+33,33,31.0,18.0,Topic,ZwaveldioxideSO2_30,Zwaveldioxide (SO2),SO2 wordt gevormd door de verbranding van de in brandstoffen aanwezige zwavel. Het veroorzaakt verzuring van het milieu.,,Double,gram/km,3.0,Missing

@@ -1,0 +1,22 @@
+,ID,Position,ParentID,Type,Key,Title,Description,ReleasePolicy,Datatype,Unit,Decimals,Default
+0,0,0.0,,Dimension,BronTechniek,Bron/techniek,,,,,,
+1,1,1.0,,Dimension,Energietoepassingen,Energietoepassingen,,,,,,
+2,2,2.0,,TimeDimension,Perioden,Perioden,,True,,,,
+3,3,,,TopicGroup,,Vermeden verbruik van fossiele energie,"Het vermeden verbruik van fossiele energie is de hoeveelheid fossiele energie (en kernenergie) die nodig geweest zou zijn als de hernieuwbare energie niet gebruikt zou zijn.
+Bij de berekening van vermeden verbruik van fossiele energie gaat het om de som van:
+1. Het vermeden verbruik van fossiele energie door de binnenlandse productie van elektriciteit, warmte en gas uit hernieuwbare bronnen.
+2. Het vermeden verbruik van fossiele energie door de op de binnenlandse markt verkochte biobrandstoffen voor het wegverkeer.
+De import en export van groene stroom telt niet mee.",,,,,
+4,4,3.0,3.0,Topic,VermedenVerbruik_1,Vermeden verbruik,"In deze tabel wordt als eenheid de TeraJoule (TJ) gebruikt.
+Dit is 1 000 000 000 000 joule (een 1 met 12 nullen). Een joule is een eenheid van energie die overeenkomt met 0,24 calorie.
+Een TJ komt overeen met 31 600 kubieke meter aardgas of 278 000 kilowattuur elektriciteit.",,Long,TJ,0.0,Impossible
+5,5,4.0,3.0,Topic,VermedenVerbruikRelatief_2,Vermeden verbruik relatief,Vermeden energie als percentage van het totaal binnenlands energieverbruik. Het totaal binnenlands verbruik is gedefinieerd als de hoeveelheid die in het land beschikbaar komt (invoer plus winning) minus de hoeveelheid die het land verlaat (uitvoer en brandstofbunkering voor internationaal transport) plus of min de voorraadmutatie.,,Double,% van totaal energieverbruik,2.0,Impossible
+6,6,,,TopicGroup,,Vermeden emissie van kooldioxide (CO2),"Emissie: Uitstoot van een stof vanuit een bron. De hoeveelheid kooldioxide die uitgestoten zou zijn, wanneer er geen gebruik zou zijn gemaakt van de betreffende hernieuwbare energiebron. Gerekend is met referentietechnologieën die gedefinieerd zijn in het Protocol Monitoring Hernieuwbare Energie (RVO.nl en CBS, 2015). Het gaat hierbij om de binnenlandse productie van hernieuwbare elektriciteit, warmte en gas. De import van groene stroom telt niet mee.
+Bij de berekening van de vermeden emissies kooldioxide wordt alleen gekeken naar de vermeden emissies bij de productie van hernieuwbare elektriciteit, warmte en gas. Er wordt niet gekeken naar de verschillen tussen hernieuwbare en fossiele energie bij de winning en omzetting van brandstoffen en bij het maken van installaties voor de productie van elektriciteit, warmte en gas.",,,,,
+7,7,5.0,6.0,Topic,VermedenEmissie_3,Vermeden emissie,"Emissie: Uitstoot van een stof vanuit een bron.
+CO2: Kooldioxide. 1 kton = 1 000 ton = 1 miljoen kg.",,Long,kton,0.0,Impossible
+8,8,6.0,6.0,Topic,VermedenEmissieRelatief_4,Vermeden emissie relatief,"Vermeden emissie van kooldioxide als percentage van de totale Nederlandse CO2 emissie volgens de IPCC richtlijnen (Kyoto Protocol).
+Emissie: Uitstoot van een stof vanuit een bron.
+CO2: Kooldioxide.
+
+De cijfers voor de totale emissies van kooldioxide zijn voorlopig.",,Double,% van totale CO2 emissie,2.0,Impossible

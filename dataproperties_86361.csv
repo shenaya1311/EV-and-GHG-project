@@ -1,0 +1,47 @@
+,ID,Position,ParentID,Type,Key,Title,Description,ReleasePolicy,Datatype,Unit,Decimals,Default
+0,0,0.0,,Dimension,Voertuigkenmerken,Voertuigkenmerken,,,,,,
+1,1,1.0,,TimeDimension,Perioden,Perioden,,True,,,,
+2,2,,,TopicGroup,,Wegvoertuigen,,,,,,
+3,3,2.0,2.0,Topic,TotaalWegvoertuigen_1,Totaal wegvoertuigen,"Gekentekende voertuigen op wielen bestemd voor gebruik op wegen. 
+
+Hieronder vallen personenauto's, bestelauto's, campers, vrachtauto's, trekkers voor oplegger, bussen, aanhangwagens, opleggers, motorfietsen en voertuigen met een bromfietskenteken. Met ingang van 2024 worden de landbouwvoertuigen ook meegenomen. 
+",,Long,aantal,0.0,Impossible
+4,4,3.0,2.0,Topic,Personenauto_2,Personenauto,"Voertuigen bestemd voor vervoer van personen, met ten hoogste acht zitplaatsen, die van de bestuurder niet meegerekend. ",,Long,aantal,0.0,Impossible
+5,5,4.0,2.0,Topic,Bestelauto_3,Bestelauto,"Voertuig bestemd voor het vervoer van goederen met een toegestane maximum massa van ten hoogste 3500 kg.
+",,Long,aantal,0.0,Impossible
+6,6,5.0,2.0,Topic,VrachtautoExclTrekkerVoorOplegger_4,Vrachtauto (excl. trekker voor oplegger),"Voertuig bestemd voor het vervoer van goederen met een toegestane maximum massa van meer dan 3 500 kg, exclusief trekkende voertuigen die uitsluitend of hoofdzakelijk zijn ontworpen en gebouwd voor het trekken van opleggers.",,Long,aantal,0.0,Impossible
+7,7,6.0,2.0,Topic,TrekkerVoorOplegger_5,Trekker voor oplegger,"Trekkend voertuig dat uitsluitend of hoofdzakelijk is ontworpen en gebouwd voor het trekken van opleggers.
+
+Landbouwtrekkers vallen hier niet onder.",,Long,aantal,0.0,Impossible
+8,8,7.0,2.0,Topic,Lijnbus_6,Lijnbus,Motorvoertuig voor personenvervoer over de weg met meer dan negen zitplaatsen (met inbegrip van de bestuurdersplaats) en is ingezet voor openbaar personenvervoer volgens een dienstregeling en voor het rijden van een lijnconcessie.,,Long,aantal,0.0,Impossible
+9,9,8.0,2.0,Topic,Touringcar_7,Touringcar,Motorvoertuig voor personenvervoer over de weg met meer dan negen zitplaatsen (met inbegrip van de bestuurdersplaats) en wordt gebruikt voor besloten busvervoer.,,Long,aantal,0.0,Impossible
+10,10,9.0,2.0,Topic,LandOfBosbouwtrekker_8,Land- of bosbouwtrekker,Motorvoertuig op wielen of rupsbanden bedoeld voor tractiedoeleinden met een minimumsnelheid van 6 kilometer per uur.,,Long,aantal,0.0,Impossible
+11,11,10.0,2.0,Topic,MobieleMachines_9,Mobiele machines,"Motorvoertuig speciaal voor uitvoeren van werkzaamheden en niet bedoeld voor personen- of goederenvervoer over de weg, met een minimum snelheid van 6 kilometer per uur.
+
+Hieronder vallen voertuigen zoals een bietenrooier, graafmachine, verreiker en stratenwals.",,Long,aantal,0.0,Impossible
+12,12,11.0,2.0,Topic,Aanhangwagen_10,Aanhangwagen,"Voertuig bestemd om te koppelen aan een motorvoertuig. 
+Hieronder vallen ook de caravans. 
+
+Landbouwaanhangers vallen hier niet onder.",,Long,aantal,0.0,Impossible
+13,13,12.0,2.0,Topic,Oplegger_11,Oplegger,"Wegvoertuig voor goederenvervoer zonder vooras, dat zodanig is ontworpen dat een gedeelte van het voertuig en een belangrijk gedeelte van zijn lading op een trekker voor het wegverkeer rust.
+
+Landbouw- en bosbouwtrekkers vallen hier niet onder. ",,Long,aantal,0.0,Impossible
+14,14,13.0,2.0,Topic,AanhangwagenLandOfBosbouw_12,Aanhangwagen land- of bosbouw,"Voertuig getrokken door trekker en bedoeld voor het vervoeren van ladingen of bewerken van materialen (landbouwkipper, gronddumper) of die de trekker een andere of extra functie geeft (mesttank, balenpers).",,Long,aantal,0.0,Impossible
+15,15,14.0,2.0,Topic,Camper_13,Camper,Het is een motorvoertuig dat zodanig is ingericht dat het onderdak biedt en voldoet aan specifieke inrichtingseisen.,,Long,aantal,0.0,Impossible
+16,16,15.0,2.0,Topic,Motorfiets_14,Motorfiets,"Voertuig voor het wegverkeer op twee, drie of vier wielen met een onbeladen gewicht van maximaal 400 kg. Dergelijke motorvoertuigen met een cilinderinhoud van meer dan 50 cm³ vallen hieronder, alsook motorvoertuigen met een cilinderinhoud van minder dan 50 cm³ die niet aan de definitie van bromfiets beantwoorden.",,Long,aantal,0.0,Impossible
+17,17,16.0,2.0,Topic,Bromfiets_15,Bromfiets,"Voertuig op twee wielen met een maximale constructiesnelheid van 45 km/uur, uitgerust met een verbrandingsmotor met een cilinderinhoud van niet meer dan 50 cm³ (volgens de Nederlandse wet) of een elektromotor met een vermogen van niet meer dan 4 kW. Dit is exclusief de speedpedelecs.",,Long,aantal,0.0,Impossible
+18,18,17.0,2.0,Topic,Snorfiets_16,Snorfiets,"Voertuig op twee wielen met een maximale constructiesnelheid van 25 km/uur. Dit is exclusief de speedpedelecs.
+
+Het betreft voertuigen in scooter dan wel brommer uitvoering.
+De scooter heeft kleine, brede wielen; de voeten worden tussen stuur en zadel naast elkaar geplaatst. Wettelijk vallen alle snorfietsen onder de classificatie bromfiets.
+",,Long,aantal,0.0,Impossible
+19,19,18.0,2.0,Topic,Brommobiel_17,Brommobiel,"Voertuig op vier wielen, met een maximumsnelheid van 45 km/uur en een gewicht van minder dan 350 kg. 
+
+Wettelijk vallen alle brommobielen onder de classificatie bromfiets.
+Gehandicapten-voertuigen vallen hier niet onder.
+",,Long,aantal,0.0,Impossible
+20,20,19.0,2.0,Topic,Speedpedelec_18,Speedpedelec,Een snellere elektrische fiets. De speedpedelec geeft trapondersteuning tot maximaal 45 kilometer per uur.,,Long,aantal,0.0,Impossible
+21,21,20.0,2.0,Topic,OverigeVoertuigenMetBromfietskenteken_19,Overige voertuigen met bromfietskenteken,"Alle overige voertuigen met een geldig bromfietskenteken anders dan snorfiets, bromfiets, brommobiel of speedpedelec. 
+
+Hieronder vallen onder andere bromfiets-quads, bakbromfietsen en 3-wielige brommers.
+",,Long,aantal,0.0,Impossible
