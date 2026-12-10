@@ -32,35 +32,72 @@ norm = normalize_GHG_data(total_gas)
 
 # PLOT GAS: LINE
 fig, ax = plt.subplots(figsize = (10, 5), layout = "constrained")
-g_norm = sns.lineplot(data = norm, x = "period", y = "normalized_amount", hue = "gas", palette = "deep", alpha = 0.75)
+sns.set_style("white")
+g_norm = sns.lineplot(data = norm, x = "period", y = "normalized_amount", hue = "gas", palette = "tab10", alpha = 0.75)
 g_norm.set_title("Change in Greenhouse Gas Emissions over period 2020-2025")
 g_norm.set_xlabel("Year")
 g_norm.set_ylabel("Normalized amount of emission [%]")
 sns.move_legend(g_norm, "upper left", bbox_to_anchor = (1, 1), title = "Gas")
-plt.savefig("all_GHG_line.png", dpi = 300, bbox_inches = "tight")
+#plt.savefig("all_GHG_line.png", dpi = 300, bbox_inches = "tight")
 plt.close()
 
 # PLOT VEHICLES AND GAS: LINE
-    # not plotted yet
 ev = ["A041293", "A052778", "A041294"] # only selects electric vehicles
 df_EV = vehicles[vehicles["vehicle_sort"].isin(ev)]
+df_EV["fuel_type"] = "EV"
 df_fossil = vehicles[~vehicles["vehicle_sort"].isin(ev)]
+df_fossil["fuel_type"] = "Fossil fuel"
+combined = pd.concat([df_EV, df_fossil], ignore_index = True)
+
+# get total EV and fossil
+total_vehicles = combined.groupby(["period", "fuel_type"], as_index = False)["total_amount_vehicles"].sum()
+total_vehicles["amount/M"]= total_vehicles["total_amount_vehicles"]/ (1e6)
 
 fig, ax1 = plt.subplots(figsize = (10, 5), layout = "constrained")
 ax2 = ax1.twinx()
 
-sns.lineplot(data = norm, x = "period", y = "normalized_amount", hue = "gas", estimator = "sum", errorbar = None, marker = "o", ax = ax1, legend = False)
-sns.lineplot(data = df_EV, x = "period", y = "total_amount_vehicles", estimator = "sum", errorbar = None, marker = "s", ax = ax2, color = "green", label = "EV", legend = False)
-sns.lineplot(data = df_fossil, x = "period", y = "total_amount_vehicles", hue = "category", estimator = "sum", errorbar = None, marker = "s", ax = ax2, palette = "Dark2")
-ax1.set_title("Change in CO2 emissions vs fossil fuel vehicles")
+sns.lineplot(data = norm, x = "period", y = "normalized_amount", hue = "gas", palette = "tab10", alpha = 0.75, ax = ax1)
+sns.lineplot(data = total_vehicles, x = "period", y = "amount/M", hue = "fuel_type", marker = "o", ax = ax2, palette = "inferno")
+ax1.set_title("Change in gas emission against EVs and fossil fuel vehicles ")
+ax1.set_xlabel("Year")
+ax1.set_ylabel("Normalized amount of emission [%]")
+ax2.set_ylabel("Total amount vehicles")
+handle1, label1 = ax1.get_legend_handles_labels()
+handle2, label2 = ax2.get_legend_handles_labels()
+if ax1.get_legend():
+    ax1.get_legend().remove()
+if ax2.get_legend():
+    ax2.get_legend().remove()
+ax1.legend(handle1, label1, title = "Gas", loc = "upper left", bbox_to_anchor = (1.07,1))
+ax2.legend(handle2, label2, title = "Vehicles", loc = "upper left", bbox_to_anchor = (1.07, 0.35))
+#plt.savefig("gases_vehicle_combined.png", dpi = 300)
+plt.close()
+
+    #PLOT DIESEL & HEV AND GAS: LINE
+codes = ["A019275", "A052778"] # selects diesel and HEV
+diesel_HEV_df = vehicles[vehicles["vehicle_sort"].isin(codes)]
+
+fig, ax1 = plt.subplots(figsize = (10, 5), layout = "constrained")
+ax2 = ax1.twinx()
+
+sns.set_theme()
+sns.set_context("notebook")
+sns.lineplot(data = norm, x = "period", y = "normalized_amount", hue = "gas", palette = "tab10", alpha = 0.75, ax = ax1)
+sns.lineplot(data = diesel_HEV_df, x = "period", y = "total_amount_vehicles", hue = "category", estimator = "sum", errorbar = None, marker = "s", ax = ax2, palette = "inferno")
+ax1.set_title("Change in gas emissions: diesel and HEV")
 ax1.set_xlabel("Year")
 ax1.set_ylabel("Normalized amount of emission [%]")
 ax2.set_ylabel("Total amount of fossil fuel vehicles")
-line1, label1 = ax1.get_legend_handles_labels()
-line2, label2 = ax2.get_legend_handles_labels()
-plt.legend(line1 + line2, label1 + label2)
-#plt.savefig("CO2_all_fossil_combined.png", dpi = 300)
+handle1, label1 = ax1.get_legend_handles_labels()
+handle2, label2 = ax2.get_legend_handles_labels()
+if ax1.get_legend():
+    ax1.get_legend().remove()
+if ax2.get_legend():
+    ax2.get_legend().remove()
+plt.legend(handle1 + handle2, label1 + label2, bbox_to_anchor = (1.1,1), loc = "upper left")
+#plt.savefig("gas_diesel_HEV.png", dpi = 300)
 plt.close()
+
 
 # PLOT VEHICLES AND CO2: LINE
 df_co2 = norm[norm["gas"] == "CO2"]
@@ -68,9 +105,10 @@ df_co2 = norm[norm["gas"] == "CO2"]
 fig, ax1 = plt.subplots(figsize = (10, 5), layout = "constrained")
 ax2 = ax1.twinx()
 
-sns.lineplot(data = df_co2, x = "period", y = "normalized_amount", estimator = "sum", errorbar = None, marker = "o", ax = ax1, color = "purple", label = "CO2", legend = False)
+sns.set_style("white")
+sns.lineplot(data = df_co2, x = "period", y = "normalized_amount", estimator = "sum", errorbar = None, marker = "o", ax = ax1, color = "green", label = "CO2", legend = False)
 #sns.lineplot(data = df_EV, x = "period", y = "total_amount_vehicles", estimator = "sum", errorbar = None, marker = "s", ax = ax2, color = "green", label = "EV", legend = False)
-sns.lineplot(data = df_fossil, x = "period", y = "total_amount_vehicles", hue = "category", estimator = "sum", errorbar = None, marker = "s", ax = ax2, palette = "Dark2")
+sns.lineplot(data = df_fossil, x = "period", y = "total_amount_vehicles", hue = "category", estimator = "sum", errorbar = None, marker = "s", ax = ax2, palette = "inferno")
 # label = ["Benzine", "Diesel", "Liquified Petroleum Gas (LPG)", "Natural Gas", "Other"]
 ax1.set_title("Change in CO2 emissions vs fossil fuel vehicles")
 ax1.set_xlabel("Year")
@@ -79,5 +117,5 @@ ax2.set_ylabel("Total amount of fossil fuel vehicles")
 line1, label1 = ax1.get_legend_handles_labels()
 line2, label2 = ax2.get_legend_handles_labels()
 plt.legend(line1 + line2, label1 + label2)
-#plt.savefig("CO2_all_fossil_combined.png", dpi = 300)
+plt.savefig("CO2_all_fossil_combined.png", dpi = 300)
 plt.close()
