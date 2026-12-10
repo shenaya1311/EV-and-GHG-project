@@ -6,3 +6,4 @@ Date;Work performed;Problems encountered;Learned;Resources
 4/12/2026;merged all data together;reading the metadata set containing different separator;how to deal with datafiles containing various separators;
 8/12/2026;visualized data and made initial plots using seaborn and matplotlib;;working with seaborn;seaborn offical documents
 9/12/2026;visualized more data, including combining data;;normalizing data by column / making and removing legends;seaborn and matplotlib official documents / https://youtu.be/uvqkZf3zKQo?si=z2jmlfhvKDuh_Tli / https://stackoverflow.com/questions/5484922/secondary-axis-with-twinx-how-to-add-to-legend /
+10/12/2026;finalized and styled plots;;;
