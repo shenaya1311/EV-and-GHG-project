@@ -1,0 +1,243 @@
+﻿"TableInfos"
+"ID";"Title";"ShortTitle";"Identifier";"Summary";"Modified";"ReasonDelivery";"ExplanatoryText";"Language";"Catalog";"Frequency";"Period";"ShortDescription";"Description";"DefaultPresentation";"DefaultSelection";"GraphTypes";"OutputStatus";"Source";"MetaDataModified";"SearchPriority"
+"0";"Emissies naar lucht op Nederlands grondgebied; wegverkeer";"Emissies Nederland; wegverkeer";"85347NED";"Luchtverontreiniging emissies en parkemissiefactoren wegvervoer
+Nederlands grondgebied voertuigcategorie";"2026-09-03T02:00:00";"Actualisering";"";"nl";"CBS";"Perjaar";"1990-2025";"
+Deze tabel bevat cijfers over feitelijke totale emissies naar lucht op Nederlands grondgebied door het totale wegverkeer, inclusief buitenlandse voertuigen. Daarnaast bevat deze tabel cijfers over de bijbehorende parkemissiefactoren, dit zijn de gemiddelde emissies per voertuigkilometer. 
+
+De cijfers in deze tabel betreffen uitlaatemissies door het verbranden van (motor)brandstoffen, de emissies door verdamping van brandstof uit het brandstofsysteem van voertuigen en de emissies die vrijkomen door slijtage van banden, wegdek en remmen. In vergelijking met de Statline-tabellen ‘Emissies naar lucht op Nederlands grondgebied; mobiele bronnen over emissies naar lucht’, is deze tabel exclusief NMVOS-emissie door airconditioning en de CO2-emissie door het gebruik van smeermiddelen.
+
+Om een samenhangende en consistente tijdreeks te verkrijgen wordt indien nodig ieder jaar de complete tijdreeks (her)berekend, zodat de laatste inzichten, met name ten aanzien van de emissiefactoren, in de berekeningen kunnen worden meegenomen.
+
+Gegevens beschikbaar vanaf: De feitelijke emissies zijn beschikbaar vanaf 1990, de parkemissiefactoren zijn beschikbaar vanaf 2004.
+
+Status van de cijfers: De gegevens vanaf 1990 zijn voorlopig
+
+Wijzigingen per 3 september 2026:
+De voorlopige cijfers over 2025 zijn toegevoegd.
+
+Wanneer komen er nieuwe cijfers? 
+Gewoonlijk worden de nieuwe voorlopige cijfers 9 maanden na het afsluiten van het verslagjaar verwacht. Bijstellingen van de voorlopige cijfers worden 14 maanden na afsluiting van het verslagjaar gepubliceerd.
+
+";"INHOUDSOPGAVE
+
+1. Toelichting
+2. Definities en verklaring van symbolen
+3. Koppelingen naar relevante tabellen en artikelen
+4. Bronnen en methoden
+5. Meer informatie
+
+
+1. TOELICHTING
+
+Deze tabel bevat cijfers over feitelijke totale emissies naar lucht op Nederlands grondgebied door het totale wegverkeer, inclusief buitenlandse voertuigen. Daarnaast bevat deze tabel cijfers over de bijbehorende parkemissiefactoren, dit zijn de gemiddelde emissies per voertuigkilometer. 
+
+De cijfers in deze tabel betreffen uitlaatemissies door het verbranden van (motor)brandstoffen, de emissies door verdamping van brandstof uit het brandstofsysteem van voertuigen en de emissies die vrijkomen door slijtage van banden, wegdek en remmen. In vergelijking met de Statline-tabellen ‘Emissies naar lucht op Nederlands grondgebied; mobiele bronnen over emissies naar lucht’, is deze tabel exclusief NMVOS-emissie door airconditioning en de CO2-emissie door het gebruik van smeermiddelen.
+
+Om een samenhangende en consistente tijdreeks te verkrijgen wordt indien nodig ieder jaar de complete tijdreeks (her)berekend, zodat de laatste inzichten, met name ten aanzien van de emissiefactoren, in de berekeningen kunnen worden meegenomen.
+
+Gegevens beschikbaar vanaf: De feitelijke emissies zijn beschikbaar vanaf 1990, de parkemissiefactoren zijn beschikbaar vanaf 2004.
+
+Status van de cijfers: De gegevens vanaf 1990 zijn voorlopig
+
+Wijzigingen per 3 september 2026:
+De voorlopige cijfers over 2025 zijn toegevoegd.
+
+Wanneer komen er nieuwe cijfers? 
+Gewoonlijk worden de nieuwe voorlopige cijfers 9 maanden na het afsluiten van het verslagjaar verwacht. Bijstellingen van de voorlopige cijfers worden 14 maanden na afsluiting van het verslagjaar gepubliceerd.
+
+
+2. DEFINITIES EN VERKLARING VAN SYMBOLEN
+
+Emissie: Het betreft de emissies door het verbranden van (motor)brandstoffen, de emissies door verdamping van brandstof en ladingresten (VOS) en de PM10- en PM2,5-emissies door de slijtage van banden, remvoeringen en wegdek. De emissies zijn berekend door vermenigvuldiging van activiteitsgegevens, zoals voertuigkilometers met de emissiefactor.
+
+Parkemissiefactor: emissiefactor per kilometer geldend voor het gemiddelde van alle voertuigen binnen een voertuigcategorie gedurende een bepaald statistiekjaar.
+
+Verklaring van symbolen:
+
+niets (blanco)	: het cijfer kan op logische gronden niet voorkomen
+. 		: het cijfer is onbekend, onvoldoende betrouwbaar of geheim
+*		: voorlopige cijfers
+**		: nader voorlopige cijfers
+
+
+3. KOPPELINGEN NAAR RELEVANTE TABELLEN EN ARTIKELEN
+
+Relevante tabellen:
+Statline biedt een aantal aanverwante tabellen:
+-<a href='https://opendata.cbs.nl/#/CBS/nl/dataset/84735NED/table?dl=70535'>Emissies naar lucht op Nederlands grondgebied; mobiele bronnen</a> 
+-<a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37221'>Emissies naar lucht op Nederlands grondgebied; totalen</a> 
+-<a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83390NED'>Emissies naar lucht op Nederlands grondgebied; stationaire bronnen</a> 
+-<a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/7063'>Emissies naar lucht op Nederlands grondgebied; wegverkeer</a> 
+-<a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70946NED'>Emissies van broeikasgassen, berekend volgens IPCC-richtlijnen</a> 
+-<a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70947NED'>Emissies van luchtverontreinigende stoffen volgens NEC-richtlijnen</a>  
+
+Verschil met IPCC-emissies door wegverkeer:
+De feitelijke emissies van broeikasgassen in deze tabel wijken op sommige punten af van de berekeningen die Nederland maakt in het kader van het Kyoto-protocol, de IPCC-emissies. Deze emissies (CO2, N2O en CH4) worden gepubliceerd in de Statlinetabel /""/Emissies van broeikasgassen, berekend volgens IPCC-richtlijnen/""/. Het IPCC (Intergovernmental Panel on Climate Change) verzorgt de (wetenschappelijke) begeleiding van de uitvoering van het Kyoto-protocol.
+- De IPCC-emissies door wegverkeer worden berekend op basis van de afzet van motorbrandstoffen; de feitelijke emissies op basis van het aantal voertuigkilometers op Nederlands grondgebied.
+- De IPCC-emissies door vissersschepen worden berekend op basis van de leveringen van dieselolie en zware stookolie aan de visserij; de feitelijke emissies op basis van het aantal vaartuigkilometers binnengaats en op het NCP.
+- De IPCC-emissies door benzine-recreatievaartuigen zitten in de emissies door wegverkeer, doordat geen onderscheid gemaakt kan worden in de afzet van motorbenzine.
+- De zeevaart wordt niet meegenomen bij de berekening van de IPCC-emissies.
+- De IPCC-emissies door de binnenvaart omvatten alleen de emissies door schepen met een binnenlandse bestemming. 
+- Bij de luchtvaart worden alleen de binnenlandse vluchten meegenomen bij de IPCC-emissies.
+- Bij de IPCC-emissies door defensie-activiteiten worden vlieg- en vaarbewegingen voor internationale operaties meegenomen.
+
+NEC-emissies (grensoverschrijdende luchtverontreiniging):
+In 2001 is door het Europees Parlement en de Raad van Europa een richtlijn opgesteld betreffende nationale emissieplafonds voor grensoverschrijdende luchtverontreiniging. Men noemt de richtlijn kortweg de NEC-richtlijn (NEC= National Emission Ceilings). Per land zijn daarvoor nationale plafonds vastgesteld voor SO2, NOx, NH3 en NMVOS. Bij het vaststellen van de emissies volgens de NEC-richtlijn wordt de zeevaart buiten beschouwing gelaten. De emissies door wegverkeer en de visserij worden, evenals bij de ‘IPCC-emissies’, berekend op basis van de afzet van motorbrandstoffen. Verder zijn de cijfers voor mobiele bronnen identiek aan de feitelijke emissies. De resultaten van de berekening van de NEC-emissies staan in de Statlinetabel /""/Emissies van luchtverontreinigende stoffen volgens NEC-richtlijnen/""/.
+Gegevens over de emissies naar lucht worden ook gepubliceerd in het Compendium voor de Leefomgeving. Dit is een gezamenlijke publicatie van het CBS, het Planbureau voor de Leefomgeving (PBL) en Wageningen University and Research Centre (WUR). Hierin wordt aan de hand van een groot aantal indicatoren informatie verstrekt over circa 30 onderwerpen over milieu, natuur en ruimte:  <a 
+href=/""/http://www.compendiumvoordeleefomgeving.nl/
+/""/>Compendium voor de leefomgeving</a>.
+
+Relevante artikelen:
+-<a href='https://www.emissieregistratie.nl/sites/default/files/2024-04/2024 (RIVM) Methods for calculating the emissions of transport in NL.pdf'>Methods for calculating the emissions of transport in the Netherlands</a>
+-<a href='https://www.cbs.nl/nl-nl/corporate/2020/18/uitstoot-vervuilende-stoffen-per-voertuig-berekend'>Uitstoot vervuilende stoffen per voertuig berekend</a>
+
+Meer informatie is te vinden op de themapagina <a href='https://www.cbs.nl/nl-nl/maatschappij/natuur-en-milieu'>Natuur en milieu</a> en op de themapagina <a href='https://www.cbs.nl/nl-nl/maatschappij/verkeer-en-vervoer'>Verkeer en vervoer</a>
+
+
+4. BRONNEN EN METHODEN
+
+De jaarlijkse vaststelling door het CBS van de landelijke emissies naar lucht vindt plaats binnen het samenwerkingsverband van de Emissieregistratie. De deelnemende instituten zijn: het CBS, het Rijksinstituut voor Volksgezondheid en Milieu (RIVM), het Planbureau voor de Leefomgeving (PBL), het Landbouw Economisch Instituut LEI), Alterra, Rijkswaterstaat, Deltares, TNO en de Rijksdienst voor Ondernemend Nederland (RVO). De resultaten van de registratie worden gepubliceerd via de website van de Emissieregistratie: <a href='http://www.emissieregistratie.nl'>www.emissieregistratie.nl</a> 
+De onderzoeksmethode van deze tabel is te vinden in de onderzoeksbeschrijving <a href='https://www.cbs.nl/nl-nl/onze-diensten/methoden/onderzoeksomschrijvingen/korte-onderzoeksomschrijvingen/emissies-naar-lucht-broeikasgassen-en-luchtverontreinigende-stoffen'>Emissies naar lucht; broeikasgassen en luchtverontreinigende stoffen</a>.
+
+Ieder jaar wordt door de emissieregistratie een Engelstalig rapport gepubliceerd met een uitgebreide beschrijving van de gebruikte methodiek voor berekening van emissies van mobiele bronnen in Nederland. De laatste versie staat hier: <a href='https://www.emissieregistratie.nl/sites/default/files/2024-04/2024 (RIVM) Methods for calculating the emissions of transport in NL.pdf'>Methods for calculating the emissions of transport in the Netherlands</a>
+Methoderapporten voor de vaststelling van de emissies door mobiele (en stationaire) bronnen staan verder op de website van de Emissieregistratie <a href='http://www.emissieregistratie.nl'>www.emissieregistratie.nl</a>. De CBS-cijfers over luchtemissies geven de actuele stand van zaken weer. Bij methodewijzigingen wordt, als gevolg van internationale verplichtingen, de complete tijdreeks (her)berekend. De door de Emissieregistratie vastgestelde methodewijzigingen zijn terug te vinden in de uitvoerige internationale rapportages die Nederland elk jaar dient aan te leveren: <a href='https://unfccc.int/ghg-inventories-annex-i-parties/2022'>IPCC broeikasgassen</a> en <a href='https://www.ceip.at/status-of-reporting-and-review-results'>NEC luchtverontreiniging</a>.
+
+Deze rapportages omvatten ook de oorspronkelijk aangeleverde cijfers, inclusief een duiding van de onzekerheidsmarges.
+
+
+5. MEER INFORMATIE
+
+<a href='https://www.cbs.nl/nl-nl/over-ons/contact/infoservice'>Infoservice</a>
+
+Copyright (c) Centraal Bureau voor de Statistiek, Den Haag/Heerlen 
+Verveelvoudiging is toegestaan, mits CBS als bron wordt vermeld.
+";"ts=1786452687358&graphtype=Table&r=Voertuigtype,Perioden&k=Topics";"$filter=((Perioden eq '2017JJ00') or (Perioden eq '2018JJ00') or (Perioden eq '2019JJ00') or (Perioden eq '2020JJ00') or (Perioden eq '2021JJ00') or (Perioden eq '2022JJ00') or (Perioden eq '2023JJ00') or (Perioden eq '2024JJ00') or (Perioden eq '2025JJ00'))&$select=Voertuigtype, Perioden, KooldioxideCO2_1, DistikstofoxideN2O_2, MethaanCH4_3, KoolmonoxideCO_4, NMVOS_5, StikstofoxidenNOx_6, RoetElementalCarbon_7, PM10TotaalFijnStof_8, PM10VerbrandingFijnStof_9, PM10SlijtageFijnStof_10, PM25TotaalFijnStof_11, PM25VerbrandingFijnStof_12, PM25SlijtageFijnStof_13, AmmoniakNH3_14, ZwaveldioxideSO2_15";"Table,Bar,Line";"Regulier";"CBS.";"2026-09-03T02:00:00";"2"
+"DataProperties"
+ID;Position;ParentID;Type;Key;Title;Description;ReleasePolicy;Datatype;Unit;Decimals;Default
+"0";"0";;"Dimension";"Voertuigtype";"Voertuigtype";"";;;;;
+"1";"1";;"TimeDimension";"Perioden";"Perioden";"";"true";;;;
+"2";;;"TopicGroup";"";"Emissies";"De feitelijke emissies naar lucht door mobiele bronnen op of boven Nederlands grondgebied 
+ 
+Het betreft de emissies door het verbranden van (motor)brandstoffen, de emissies door verdamping van brandstof en ladingresten (VOS) en de PM10- en PM2,5-emissies door de slijtage van banden, remvoeringen en wegdek. De emissies zijn berekend door vermenigvuldiging van activiteitsgegevens, zoals voertuigkilometers met de emissiefactor.";;;;;
+"3";"2";"2";"Topic";"KooldioxideCO2_1";"Kooldioxide (CO2)";"CO2 ontstaat vooral bij verbranding van de koolstof in brandstoffen. 
+Het is een broeikasgas (veroorzaakt opwarming van de aarde).";;"Double";"mln kg";"0";"Missing"
+"4";"3";"2";"Topic";"DistikstofoxideN2O_2";"Distikstofoxide (N2O)";"Distikstofoxide (= lachgas). N2O ontstaat bij allerlei chemische omzettingsprocessen, met name in de landbouw door denitrificatieprocessen bij mest en kunstmest en verder onder andere bij de productie van kunstmest en verder onder andere bij de productie van salpeterzuur en in autokatalysatoren. Het is een broeikasgas (veroorzaakt opwarming van de aarde).
+
+N2O ontstaat bij mobiele bronnen vooral in de opwarmfase van autokatalysatoren door onvolledige omzetting van stikstofoxiden (NOx) in stikstof (N2). ";;"Double";"mln kg";"2";"Missing"
+"5";"4";"2";"Topic";"MethaanCH4_3";"Methaan (CH4)";"Methaan (= aardgas). CH4 ontstaat onder andere door onvolledige verbranding van brandstoffen, lekkage van het aardgasnet en door vergisting. 
+Methaan is een broeikasgas (veroorzaakt opwarming van de aarde).";;"Double";"mln kg";"2";"Missing"
+"6";"5";"2";"Topic";"KoolmonoxideCO_4";"Koolmonoxide (CO)";"CO ontstaat vooral door onvolledige verbranding van brandstof. 
+Het is een giftig gas (schadelijk voor de gezondheid); in hoge concentraties dodelijk.";;"Double";"mln kg";"2";"Missing"
+"7";"6";"2";"Topic";"NMVOS_5";"NMVOS";"Vluchtige organische stoffen, exclusief methaan.
+Vluchtige organische stoffen ontstaan onder andere door onvolledige verbranding van brandstoffen en door verdamping van brandstoffen, koelmiddelen en ander chemische stoffen.
+van brandstoffen, koelmiddelen en ander chemische stoffen. Daarnaast ontstaan VOS-emissies tijdens allerlei industriële processen. 
+Vluchtige organische stoffen spelen een rol bij de vorming van smog en zijn soms kankerverwekkend.";;"Double";"mln kg";"2";"Missing"
+"8";"7";"2";"Topic";"StikstofoxidenNOx_6";"Stikstofoxiden (NOx)";"Nitrogen oxides (NOx) Stikstofoxiden worden in de motor gevormd door verbranding van stikstof uit de lucht. Ze veroorzaken verzuring en spelen een rol bij smogvorming.";;"Double";"mln kg";"2";"Missing"
+"9";"8";"2";"Topic";"RoetElementalCarbon_7";"Roet (Elemental Carbon)";"Roet ofwel Elemental Carbon bestaat uit koolstof met verbindingen zoals metalen en ontstaat bij de onvolledige verbranding van bijvoorbeeld diesel. Ook benzineauto's zorgen voor roet in de lucht. Roet kan worden gebruikt als indicator in aanvulling op fijnstof (PM10 en PM2,5).";;"Double";"mln kg";"2";"Missing"
+"10";"9";"2";"Topic";"PM10TotaalFijnStof_8";"PM10 Totaal (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen.
+
+De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+PM10 (fijn stof) is het totaal van PM10 Verbranding (fijn stof) en PM10 Slijtage (fijn stof).";;"Double";"mln kg";"2";"Missing"
+"11";"10";"2";"Topic";"PM10VerbrandingFijnStof_9";"PM10 Verbranding (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Verbranding betreft enkel de PM10 die vrijkomt bij verbranding van motorbrandstof.";;"Double";"mln kg";"2";"Missing"
+"12";"11";"2";"Topic";"PM10SlijtageFijnStof_10";"PM10 Slijtage (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Slijtage betreft enkel de PM10 die vrijkomt door slijtage van wegdek, banden en remmen.";;"Double";"mln kg";"2";"Missing"
+"13";"12";"2";"Topic";"PM25TotaalFijnStof_11";"PM2.5 Totaal (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+
+PM2.5 betreft de uitstoot door verbranding plus de uitstoot door slijtage van wegdek, banden en remmen.
+";;"Double";"mln kg";"2";"Missing"
+"14";"13";"2";"Topic";"PM25VerbrandingFijnStof_12";"PM2.5 Verbranding (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Verbranding betreft enkel de PM2.5 die vrijkomt bij verbranding van motorbrandstof.";;"Double";"mln kg";"2";"Missing"
+"15";"14";"2";"Topic";"PM25SlijtageFijnStof_13";"PM2.5 Slijtage (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Slijtage betreft enkel de PM2.5 die vrijkomt door slijtage van wegdek, banden en remmen.";;"Double";"mln kg";"2";"Missing"
+"16";"15";"2";"Topic";"AmmoniakNH3_14";"Ammoniak (NH3)";"Ammoniak (NH3). NH3 ontstaat vooral bij natuurlijke processen, maar ook, in mindere mate, bij de verbranding van brandstoffen en bij industriële processen. 
+De belangrijkste bron is natuurlijke mest. NH3 veroorzaakt verzuring van het milieu.";;"Double";"mln kg";"2";"Missing"
+"17";"16";"2";"Topic";"ZwaveldioxideSO2_15";"Zwaveldioxide (SO2)";"SO2 wordt gevormd door de verbranding van de in brandstoffen aanwezige zwavel. Het veroorzaakt verzuring van het milieu.";;"Double";"mln kg";"2";"Missing"
+"18";;;"TopicGroup";"";"Parkemissiefactoren";"De gemiddelde emissie per voertuigkilometer, per voertuigcategorie. Deze is gewogen naar aandelen van de verschillende voertuigklassen (= bouwjaren en gewichtsklassen) in de verkeersprestatie van de betreffende voertuigcategorie.";;;;;
+"19";"17";"18";"Topic";"KooldioxideCO2_16";"Kooldioxide (CO2)";"CO2 ontstaat vooral bij verbranding van de koolstof in brandstoffen. 
+Het is een broeikasgas (veroorzaakt opwarming van de aarde).";;"Double";"gram/km";"0";"Missing"
+"20";"18";"18";"Topic";"DistikstofoxideN2O_17";"Distikstofoxide (N2O)";"Distikstofoxide (= lachgas). N2O ontstaat bij allerlei chemische omzettingsprocessen, met name in de landbouw door denitrificatieprocessen bij mest en kunstmest en verder onder andere bij de productie van kunstmest en verder onder andere bij de productie van salpeterzuur en in autokatalysatoren. 
+Het is een broeikasgas (veroorzaakt opwarming van de aarde).
+
+N2O ontstaat bij mobiele bronnen vooral in de opwarmfase van autokatalysatoren door onvolledige omzetting van stikstofoxiden (NOx) in stikstof (N2). ";;"Double";"gram/km";"3";"Missing"
+"21";"19";"18";"Topic";"MethaanCH4_18";"Methaan (CH4)";"Methaan (= aardgas). CH4 ontstaat onder andere door onvolledige verbranding van brandstoffen, lekkage van het aardgasnet en door vergisting. 
+Methaan is een broeikasgas (veroorzaakt opwarming van de aarde).";;"Double";"gram/km";"3";"Missing"
+"22";"20";"18";"Topic";"KoolmonoxideCO_19";"Koolmonoxide (CO)";"CO ontstaat vooral door onvolledige verbranding van brandstof. 
+Het is een giftig gas (schadelijk voor de gezondheid); in hoge concentraties dodelijk.";;"Double";"gram/km";"2";"Missing"
+"23";"21";"18";"Topic";"NMVOS_20";"NMVOS";"Vluchtige organische stoffen, exclusief methaan.
+Vluchtige organische stoffen ontstaan onder andere door onvolledige verbranding van brandstoffen en door verdamping van brandstoffen, koelmiddelen en ander chemische stoffen.
+van brandstoffen, koelmiddelen en ander chemische stoffen. Daarnaast ontstaan VOS-emissies tijdens allerlei industriële processen. 
+Vluchtige organische stoffen spelen een rol bij de vorming van smog en zijn soms kankerverwekkend.";;"Double";"gram/km";"2";"Missing"
+"24";"22";"18";"Topic";"StikstofoxidenNOx_21";"Stikstofoxiden (NOx)";"Nitrogen oxides (NOx) Stikstofoxiden worden in de motor gevormd door verbranding van stikstof uit de lucht. Ze veroorzaken verzuring en spelen een rol bij smogvorming.";;"Double";"gram/km";"2";"Missing"
+"25";"23";"18";"Topic";"RoetElementalCarbon_22";"Roet (Elemental Carbon)";"Roet ofwel Elemental Carbon bestaat uit koolstof met verbindingen zoals metalen en ontstaat bij de onvolledige verbranding van bijvoorbeeld diesel. Ook benzineauto's zorgen voor roet in de lucht. Roet kan worden gebruikt als indicator in aanvulling op fijnstof (PM10 en PM2,5).";;"Double";"gram/km";"3";"Missing"
+"26";"24";"18";"Topic";"PM10TotaalFijnStof_23";"PM10 Totaal (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen.
+
+De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+PM10 (fijn stof) is het totaal van PM10 Verbranding (fijn stof) en PM10 Slijtage (fijn stof)
+";;"Double";"gram/km";"3";"Missing"
+"27";"25";"18";"Topic";"PM10VerbrandingFijnStof_24";"PM10 Verbranding (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Verbranding betreft enkel de PM10 die vrijkomt bij verbranding van motorbrandstof.";;"Double";"gram/km";"3";"Missing"
+"28";"26";"18";"Topic";"PM10SlijtageFijnStof_25";"PM10 Slijtage (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 10 micrometer). PM10 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM10 Slijtage betreft enkel de PM10 die vrijkomt door slijtage van wegdek, banden en remmen";;"Double";"gram/km";"3";"Missing"
+"29";"27";"18";"Topic";"PM25TotaalFijnStof_26";"PM2.5 Totaal (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. De emissie van fijn stof door wegverkeer ontstaat voor het grootste deel bij de verbranding van de motorbrandstof. Daarnaast komt fijn stof vrij bij de slijtage van banden, wegdek en remvoeringen.
+
+PM2.5 betreft de uitstoot door verbranding plus de uitstoot door slijtage van wegdek, banden en remmen
+";;"Double";"gram/km";"3";"Missing"
+"30";"28";"18";"Topic";"PM25VerbrandingFijnStof_27";"PM2.5 Verbranding (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Verbranding betreft enkel de PM2.5 die vrijkomt bij verbranding van motorbrandstof.";;"Double";"gram/km";"3";"Missing"
+"31";"29";"18";"Topic";"PM25SlijtageFijnStof_28";"PM2.5 Slijtage (fijn stof)";"Fijn Stof (deeltjes met doorsnede kleiner dan 2,5 micrometer). PM2.5 ontstaat onder andere bij de verbranding van dieselolie (/""/dieselrook), slijtage van wegdek, banden en remmen, allerlei industriële processen en op- en overslag. Fijn stof is schadelijk voor de gezondheid. Het dringt diep door in de longen. PM2.5 Slijtage betreft enkel de PM2.5 die vrijkomt door slijtage van wegdek, banden en remmen";;"Double";"gram/km";"3";"Missing"
+"32";"30";"18";"Topic";"AmmoniakNH3_29";"Ammoniak (NH3)";"Ammoniak (NH3). NH3 ontstaat vooral bij natuurlijke processen, maar ook, in mindere mate, bij de verbranding van brandstoffen en bij industriële processen. 
+De belangrijkste bron is natuurlijke mest. NH3 veroorzaakt verzuring van het milieu.";;"Double";"gram/km";"3";"Missing"
+"33";"31";"18";"Topic";"ZwaveldioxideSO2_30";"Zwaveldioxide (SO2)";"SO2 wordt gevormd door de verbranding van de in brandstoffen aanwezige zwavel. Het veroorzaakt verzuring van het milieu.";;"Double";"gram/km";"3";"Missing"
+"Voertuigtype"
+Key;Title;Description
+"A018928";"Totaal motorvoertuigen";"Gemotoriseerde voertuigen voor het wegverkeer.
+Hieronder vallen personenauto's, bedrijfsmotorvoertuigen (bestelauto's, vrachtauto's, trekkers, speciale voertuigen, bussen), motorfietsen en voertuigen met een bromfietskenteken.
+Op rails rijdende voertuigen en fietsen met trapondersteuning vallen hier niet onder."
+"A018943";"Personenauto's";"Motorvoertuigen voor personenvervoer over de weg, exclusief brom-  en motorfietsen, met maximaal negen zitplaatsen (met inbegrip van de bestuurdersplaats).
+
+Hieronder vallen:
+a) personenauto's
+b) bestelwagens ontworpen voor en voornamelijk gebruikt voor het vervoer van reizigers
+c) taxi's
+d) huurauto's
+e) ziekenwagens
+f) campers.
+Lichte wegvoertuigen voor goederenvervoer over de weg, touringcars, autobussen en minibussen vallen hier niet onder.
+Het begrip personenauto omvat ook taxi's en huurauto's met minder dan tien zitplaatsen. Vanaf 1 mei 2009 worden campers gekentekend als personenauto of als bus afhankelijk van het aantal zitplaatsen. Vóór die datum zijn campers geregistreerd als speciale voertuigen."
+"A018944";"Motorfietsen";"Voertuigen voor het wegverkeer op twee, drie of vier wielen met een onbeladen gewicht van maximaal 400 kg. Dergelijke motorvoertuigen met een cilinderinhoud van meer dan 50 cm³ vallen hieronder, alsook motorvoertuigen met een cilinderinhoud van minder dan 50 cm³ die niet aan de definitie van bromfiets beantwoorden."
+"A018934";"Voertuigen met bromfietskenteken";"Voertuigen met een geldig Nederlands bromfietskenteken en toegelaten tot deelname aan het verkeer op de openbare weg. Het totaal van alle snorfietsen, bromfietsen, brommobielen en overige voertuigen met bromfietskenteken (zoals bromfiets-quads, bakbromfietsen en 3-wielige brommers). Exclusief gehandicapten-voertuigen."
+"A051769";"Lichte bedrijfsvoertuigen";"Lichte motorvoertuigen ingericht voor het vervoer van goederen, voor het uitvoeren van bijzondere doeleinden. Hieronder vallen de bestelauto's en de lichte speciale voertuigen."
+"A051770";"Zware bedrijfsvoertuigen";"Zware motorvoertuigen ingericht voor het vervoer van goederen, voor het uitvoeren van bijzondere doeleinden of voor het trekken van opleggers. Hieronder vallen de vrachtauto's (excl. trekker voor oplegger), trekkers voor oplegger en de zware speciale voertuigen."
+"A018940";"Bussen";"Motorvoertuigen voor personenvervoer over de weg met meer dan negen zitplaatsen (met inbegrip van de bestuurdersplaats)."
+"Perioden"
+Key;Title;Description;Status
+"1990JJ00";"1990";"Voorlopige cijfers";"Voorlopig"
+"1991JJ00";"1991";"Voorlopige cijfers";"Voorlopig"
+"1992JJ00";"1992";"Voorlopige cijfers";"Voorlopig"
+"1993JJ00";"1993";"Voorlopige cijfers";"Voorlopig"
+"1994JJ00";"1994";"Voorlopige cijfers";"Voorlopig"
+"1995JJ00";"1995";"Voorlopige cijfers";"Voorlopig"
+"1996JJ00";"1996";"Voorlopige cijfers";"Voorlopig"
+"1997JJ00";"1997";"Voorlopige cijfers";"Voorlopig"
+"1998JJ00";"1998";"Voorlopige cijfers";"Voorlopig"
+"1999JJ00";"1999";"Voorlopige cijfers";"Voorlopig"
+"2000JJ00";"2000";"Voorlopige cijfers";"Voorlopig"
+"2001JJ00";"2001";"Voorlopige cijfers";"Voorlopig"
+"2002JJ00";"2002";"Voorlopige cijfers";"Voorlopig"
+"2003JJ00";"2003";"Voorlopige cijfers";"Voorlopig"
+"2004JJ00";"2004";"Voorlopige cijfers";"Voorlopig"
+"2005JJ00";"2005";"Voorlopige cijfers";"Voorlopig"
+"2006JJ00";"2006";"Voorlopige cijfers";"Voorlopig"
+"2007JJ00";"2007";"Voorlopige cijfers";"Voorlopig"
+"2008JJ00";"2008";"Voorlopige cijfers";"Voorlopig"
+"2009JJ00";"2009";"Voorlopige cijfers";"Voorlopig"
+"2010JJ00";"2010";"Voorlopige cijfers";"Voorlopig"
+"2011JJ00";"2011";"Voorlopige cijfers";"Voorlopig"
+"2012JJ00";"2012";"Voorlopige cijfers";"Voorlopig"
+"2013JJ00";"2013";"Voorlopige cijfers";"Voorlopig"
+"2014JJ00";"2014";"Voorlopige cijfers";"Voorlopig"
+"2015JJ00";"2015";"Voorlopige cijfers";"Voorlopig"
+"2016JJ00";"2016";"Voorlopige cijfers";"Voorlopig"
+"2017JJ00";"2017";"Voorlopige cijfers";"Voorlopig"
+"2018JJ00";"2018";"Voorlopige cijfers";"Voorlopig"
+"2019JJ00";"2019";"Voorlopige cijfers";"Voorlopig"
+"2020JJ00";"2020";"Voorlopige cijfers";"Voorlopig"
+"2021JJ00";"2021";"Voorlopige cijfers";"Voorlopig"
+"2022JJ00";"2022";"Voorlopige cijfers";"Voorlopig"
+"2023JJ00";"2023";"Voorlopige cijfers";"Voorlopig"
+"2024JJ00";"2024";"Voorlopige cijfers";"Voorlopig"
+"2025JJ00";"2025";"Voorlopige cijfers";"Voorlopig"

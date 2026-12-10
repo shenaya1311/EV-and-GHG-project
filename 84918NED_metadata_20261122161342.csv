@@ -1,0 +1,312 @@
+﻿"TableInfos"
+"ID";"Title";"ShortTitle";"Identifier";"Summary";"Modified";"ReasonDelivery";"ExplanatoryText";"Language";"Catalog";"Frequency";"Period";"ShortDescription";"Description";"DefaultPresentation";"DefaultSelection";"GraphTypes";"OutputStatus";"Source";"MetaDataModified";"SearchPriority"
+"0";"Vermeden verbruik fossiele energie en emissie CO2";"Vermeden verbruik fossiele energie en CO";"84918NED";"Vermeden verbruik fossiele energie en emissie CO2
+Bron/techniek, Energietoepassingen, Onderwerp";"2026-06-19T02:00:00";"Actualisering";"";"nl";"CBS";"Perjaar";"1990-2025";"
+Deze tabel bevat cijfers over het vermeden verbruik van fossiele energie en de vermeden emissie van kooldioxide (CO2). Cijfers worden zowel in absolute zin gepresenteerd als ten opzichte van de totale emissie van CO2 in Nederland.
+
+Met het verbruik van hernieuwbare energie wordt het verbruik van fossiele energie vermeden en daarmee de uitstoot van CO2 die met het verbruik van fossiele brandstoffen zou zijn ontstaan. Hernieuwbare energie is energie uit wind, waterkracht, zon, bodem, buitenluchtwarmte en biomassa. Dit is energie uit natuurlijke processen die constant wordt aangevuld.
+
+De gegevens kunnen worden uitgesplitst naar energiebron/techniek en naar toepassing (elektriciteit, warmte en vervoer).
+
+Vanaf verslagjaar 2021 gelden er in het kader van de EU-Richtlijn Hernieuwbare Energie (2018) nieuwe duurzaamheidscriteria voor vaste en gasvormige biomassa verbruikt in installaties boven een bepaalde vermogensgrens. Alleen de vaste en gasvormige biomassa die aan deze duurzaamheidscriteria voldoen zijn meegenomen in de berekening van het vermeden verbruik van fossiele energie en emissie van CO2 in 2021.
+Een uitzondering geldt voor biogas dat is ingezet voor de productie van groen gas. De huidige methode maakt geen onderscheid tussen duurzaam en niet-duurzame inzet van biogas voor de productie van groen gas. Hierin wijkt deze methode af van de bruto eindverbruik-methode gebruikt voor de meeste hernieuwbare energiestatistieken. Zie Protocol Monitoring Hernieuwbare Energie RVO CBS voor meer informatie over beide methodes.
+
+Gegevens beschikbaar vanaf: 1990
+
+Status van de cijfers:
+De cijfers in deze tabel zijn definitief tot en met 2023, nader voorlopig voor de verslagjaren 2024 en 2025.
+
+Wijzigingen per 19 juni 2026:
+Nader voorlopige cijfers over 2025 toegevoegd.
+
+Wijzigingen per december 2025:
+Cijfers over 2021 en 2022 zijn gereviseerd en cijfers over 2023 en 2024 zijn bijgesteld.
+De revisie heeft betrekking op verbeterde data over (bio)diesel en verbruik van mobiele werktuigen in de bouwnijverheid en de diensten. Hierdoor vindt er een verschuiving plaats van biodieselverbruik met energietoepassing vervoer naar energietoepassing warmte. Cijfers over diverse andere energiedragers en technieken zijn licht gewijzigd door het beschikbaar komen van nieuwe informatie.
+De cijfers over “Bodemwarmte, warmtepompen” en “Buitenluchtwarmte” voor 2024 wijken af van de cijfers zoals gepubliceerd in de warmtepompentabel (StatLine-code 85523). De referentierendementen om de vermeden verbruiken en emissies te berekenen voor 2024 zijn in december 2025 gepubliceerd. Tijdens de update in november 2025 van de warmtepompentabel zijn de referentierendementen van 2023 gebruikt, wat voor het verschil tussen de cijfers zorgt.
+
+Wanneer komen er nieuwe cijfers:
+Nader voorlopige cijfers over het voorafgaande jaar verschijnen elk jaar in juni.
+In december worden deze cijfers bijgesteld.
+Definitieve cijfers verschijnen in december twee jaar na afloop van het verslagjaar.
+
+";"INHOUDSOPGAVE
+
+1. Toelichting
+2. Definities en verklaring van symbolen
+3. Koppelingen naar relevante tabellen en artikelen
+4. Bronnen en methoden
+5. Meer informatie
+
+
+1. TOELICHTING
+
+Deze tabel bevat cijfers over het vermeden verbruik van fossiele energie en de vermeden emissie van kooldioxide (CO2). Cijfers worden zowel in absolute zin gepresenteerd als ten opzichte van de totale emissie van CO2 in Nederland.
+
+Met het verbruik van hernieuwbare energie wordt het verbruik van fossiele energie vermeden en daarmee de uitstoot van CO2 die met het verbruik van fossiele brandstoffen zou zijn ontstaan. Hernieuwbare energie is energie uit wind, waterkracht, zon, bodem, buitenluchtwarmte en biomassa. Dit is energie uit natuurlijke processen die constant wordt aangevuld.
+
+De gegevens kunnen worden uitgesplitst naar energiebron/techniek en naar toepassing (elektriciteit, warmte en vervoer).
+
+Vanaf verslagjaar 2021 gelden er in het kader van de EU-Richtlijn Hernieuwbare Energie (2018) nieuwe duurzaamheidscriteria voor vaste en gasvormige biomassa verbruikt in installaties boven een bepaalde vermogensgrens. Alleen de vaste en gasvormige biomassa die aan deze duurzaamheidscriteria voldoen zijn meegenomen in de berekening van het vermeden verbruik van fossiele energie en emissie van CO2 in 2021.
+Een uitzondering geldt voor biogas dat is ingezet voor de productie van groen gas. De huidige methode maakt geen onderscheid tussen duurzaam en niet-duurzame inzet van biogas voor de productie van groen gas. Hierin wijkt deze methode af van de bruto eindverbruik-methode gebruikt voor de meeste hernieuwbare energiestatistieken. Zie Protocol Monitoring Hernieuwbare Energie RVO CBS voor meer informatie over beide methodes.
+
+Gegevens beschikbaar vanaf: 1990
+
+Status van de cijfers:
+De cijfers in deze tabel zijn definitief tot en met 2023, nader voorlopig voor de verslagjaren 2024 en 2025.
+
+Wijzigingen per 19 juni 2026:
+Nader voorlopige cijfers over 2025 toegevoegd.
+
+Wijzigingen per december 2025:
+Cijfers over 2021 en 2022 zijn gereviseerd en cijfers over 2023 en 2024 zijn bijgesteld.
+De revisie heeft betrekking op verbeterde data over (bio)diesel en verbruik van mobiele werktuigen in de bouwnijverheid en de diensten. Hierdoor vindt er een verschuiving plaats van biodieselverbruik met energietoepassing vervoer naar energietoepassing warmte. Cijfers over diverse andere energiedragers en technieken zijn licht gewijzigd door het beschikbaar komen van nieuwe informatie.
+De cijfers over “Bodemwarmte, warmtepompen” en “Buitenluchtwarmte” voor 2024 wijken af van de cijfers zoals gepubliceerd in de warmtepompentabel (StatLine-code 85523). De referentierendementen om de vermeden verbruiken en emissies te berekenen voor 2024 zijn in december 2025 gepubliceerd. Tijdens de update in november 2025 van de warmtepompentabel zijn de referentierendementen van 2023 gebruikt, wat voor het verschil tussen de cijfers zorgt.
+
+Wanneer komen er nieuwe cijfers:
+Nader voorlopige cijfers over het voorafgaande jaar verschijnen elk jaar in juni.
+In december worden deze cijfers bijgesteld.
+Definitieve cijfers verschijnen in december twee jaar na afloop van het verslagjaar.
+
+
+2. DEFINITIES EN VERKLARING VAN SYMBOLEN
+
+Vermeden verbruik van fossiele energie
+Het vermeden verbruik van fossiele energie is de hoeveelheid fossiele energie (en kernenergie) die nodig geweest zou zijn als de hernieuwbare energie niet gebruikt zou zijn.
+Bij de berekening van vermeden verbruik van fossiele energie gaat het om de som van:
+1. Het vermeden verbruik van fossiele energie door de binnenlandse productie van elektriciteit, warmte en gas uit hernieuwbare bronnen.
+2. Het vermeden verbruik van fossiele energie door de op de binnenlandse markt verkochte biobrandstoffen voor het wegverkeer.
+
+De import en export van groene stroom telt niet mee.
+
+Vermeden emissie van kooldioxide (CO2)
+De hoeveelheid kooldioxide die uitgestoten zou zijn, wanneer er geen gebruik zou zijn gemaakt van de betreffende hernieuwbare energiebron. Gerekend is met referentietechnologieën die gedefinieerd zijn in het Protocol Monitoring Hernieuwbare Energie. Het gaat hierbij om de binnenlandse productie van hernieuwbare elektriciteit, warmte en gas. De import van groene stroom telt niet mee.
+
+Bij de berekening van de vermeden emissies kooldioxide wordt alleen gekeken naar de vermeden emissies bij de productie van hernieuwbare elektriciteit, warmte en gas. Er wordt niet gekeken naar de verschillen tussen hernieuwbare en fossiele energie bij de winning en omzetting van brandstoffen en bij het maken van installaties voor de productie van elektriciteit, warmte en gas.
+
+Hernieuwbare energie
+Energie uit wind, waterkracht, zon, bodem, buitenluchtwarmte en biomassa. Dit is energie uit natuurlijke processen die constant worden aangevuld.
+
+Fossiele energie
+Energie uit aardgas, aardolie, steenkool of radioactief materiaal. Dit is energie uit natuurlijke processen die niet of slechts zeer langzaam wordt aangevuld.
+
+Verklaring van symbolen:
+
+niets (blanco)	: het cijfer kan op logische gronden niet voorkomen
+. 		: het cijfer is onbekend, onvoldoende betrouwbaar of geheim
+*		: voorlopige cijfers
+**		: nader voorlopige cijfers
+
+In deze tabel wordt het symbool niets (blanco) ook gebruikt voor cellen die nihil zijn.
+
+
+3. KOPPELINGEN NAAR RELEVANTE TABELLEN EN ARTIKELEN
+
+Relevante tabellen:
+
+De belangrijkste aanverwante tabellen over hernieuwbare energie zijn:
+- <a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/82610NED'>Hernieuwbare elektriciteit; productie en vermogen</a>
+- <a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/82004NED'>Biomassa; verbruik en energieproductie uit biomassa per techniek</a>
+- <a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/86329NED'>Hernieuwbare energie; verbruik naar energiebron en techniek</a>
+- <a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/86330NED'>Hernieuwbare warmte en koude; verbruik naar energiebron en techniek</a>
+
+Elektriciteitsproductie uit biomassa, waterkracht, wind en zon per maand is opgenomen in:
+- <a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84575NED'>Elektriciteitsbalans; aanbod en verbruik</a>
+
+De energiebalans staat hier:
+- <a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83140NED'>Energiebalans; aanbod, omzetting en verbruik</a>
+- <a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83989NED'>Energiebalans; aanbod en verbruik, sector</a>
+
+De tabel die met deze tabel is opgevolgd staat in het archief:
+<a href='https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83109NED'>Hernieuwbare energie; eindverbruik en vermeden verbruik fossiele energie,1990-2019</a>
+
+Relevant artikel:
+
+Een toelichting bij de ontwikkelingen en een methodologische verantwoording is te vinden in de publicatie: <a href=/""/https://www.cbs.nl/nl-nl/reeksen/reeks-hernieuwbare-energie-in-nederland-/""/>Hernieuwbare energie in Nederland</a>.
+
+Meer informatie is te vinden op de themapagina <a href='https://www.cbs.nl/nl-nl/economie/industrie-en-energie'>Industrie en energie</a>.
+
+
+4. BRONNEN EN METHODEN
+
+De onderzoeksmethode van deze tabel is te vinden in de onderzoeksbeschrijving <a href='https://www.cbs.nl/nl-nl/onze-diensten/methoden/onderzoeksomschrijvingen/korte-onderzoeksbeschrijvingen/hernieuwbare-energie'>Hernieuwbare energie</a>.
+
+De berekeningswijze voor hernieuwbare energie staat in meer detail beschreven in het <a href='https://www.cbs.nl/nl-nl/onze-diensten/methoden/onderzoeksomschrijvingen/aanvullende-onderzoeksomschrijvingen/protocol-monitoring-hernieuwbare-energie-rvo-cbs'>Protocol Monitoring Hernieuwbare Energie (RVO.nl en CBS)</a>.
+
+
+5. MEER INFORMATIE
+
+<a href='https://www.cbs.nl/nl-nl/over-ons/contact/infoservice'>Infoservice</a>
+
+Copyright © Centraal Bureau voor de Statistiek, Den Haag/Heerlen
+
+Verveelvoudiging is toegestaan, mits het CBS als bron wordt vermeld.";"ts=1781553936360&graphtype=Table&r=BronTechniek&k=Perioden,Topics&t=Energietoepassingen";"$filter=((Energietoepassingen eq 'E007022 ')) and ((Perioden eq '2024JJ00') or (Perioden eq '2025JJ00'))&$select=BronTechniek, Energietoepassingen, Perioden, VermedenVerbruik_1, VermedenEmissie_3";"Table,Bar,Line";"Regulier";"CBS.";"2026-06-19T02:00:00";"2"
+"DataProperties"
+ID;Position;ParentID;Type;Key;Title;Description;ReleasePolicy;Datatype;Unit;Decimals;Default
+"0";"0";;"Dimension";"BronTechniek";"Bron/techniek";"";;;;;
+"1";"1";;"Dimension";"Energietoepassingen";"Energietoepassingen";"";;;;;
+"2";"2";;"TimeDimension";"Perioden";"Perioden";"";"true";;;;
+"3";;;"TopicGroup";"";"Vermeden verbruik van fossiele energie";"Het vermeden verbruik van fossiele energie is de hoeveelheid fossiele energie (en kernenergie) die nodig geweest zou zijn als de hernieuwbare energie niet gebruikt zou zijn.
+Bij de berekening van vermeden verbruik van fossiele energie gaat het om de som van:
+1. Het vermeden verbruik van fossiele energie door de binnenlandse productie van elektriciteit, warmte en gas uit hernieuwbare bronnen.
+2. Het vermeden verbruik van fossiele energie door de op de binnenlandse markt verkochte biobrandstoffen voor het wegverkeer.
+De import en export van groene stroom telt niet mee.";;;;;
+"4";"3";"3";"Topic";"VermedenVerbruik_1";"Vermeden verbruik";"In deze tabel wordt als eenheid de TeraJoule (TJ) gebruikt.
+Dit is 1 000 000 000 000 joule (een 1 met 12 nullen). Een joule is een eenheid van energie die overeenkomt met 0,24 calorie.
+Een TJ komt overeen met 31 600 kubieke meter aardgas of 278 000 kilowattuur elektriciteit.";;"Long";"TJ";"0";"Impossible"
+"5";"4";"3";"Topic";"VermedenVerbruikRelatief_2";"Vermeden verbruik relatief";"Vermeden energie als percentage van het totaal binnenlands energieverbruik. Het totaal binnenlands verbruik is gedefinieerd als de hoeveelheid die in het land beschikbaar komt (invoer plus winning) minus de hoeveelheid die het land verlaat (uitvoer en brandstofbunkering voor internationaal transport) plus of min de voorraadmutatie.";;"Double";"% van totaal energieverbruik";"2";"Impossible"
+"6";;;"TopicGroup";"";"Vermeden emissie van kooldioxide (CO2)";"Emissie: Uitstoot van een stof vanuit een bron. De hoeveelheid kooldioxide die uitgestoten zou zijn, wanneer er geen gebruik zou zijn gemaakt van de betreffende hernieuwbare energiebron. Gerekend is met referentietechnologieën die gedefinieerd zijn in het Protocol Monitoring Hernieuwbare Energie (RVO.nl en CBS, 2015). Het gaat hierbij om de binnenlandse productie van hernieuwbare elektriciteit, warmte en gas. De import van groene stroom telt niet mee.
+Bij de berekening van de vermeden emissies kooldioxide wordt alleen gekeken naar de vermeden emissies bij de productie van hernieuwbare elektriciteit, warmte en gas. Er wordt niet gekeken naar de verschillen tussen hernieuwbare en fossiele energie bij de winning en omzetting van brandstoffen en bij het maken van installaties voor de productie van elektriciteit, warmte en gas.";;;;;
+"7";"5";"6";"Topic";"VermedenEmissie_3";"Vermeden emissie";"Emissie: Uitstoot van een stof vanuit een bron.
+CO2: Kooldioxide. 1 kton = 1 000 ton = 1 miljoen kg.";;"Long";"kton";"0";"Impossible"
+"8";"6";"6";"Topic";"VermedenEmissieRelatief_4";"Vermeden emissie relatief";"Vermeden emissie van kooldioxide als percentage van de totale Nederlandse CO2 emissie volgens de IPCC richtlijnen (Kyoto Protocol).
+Emissie: Uitstoot van een stof vanuit een bron.
+CO2: Kooldioxide.
+
+De cijfers voor de totale emissies van kooldioxide zijn voorlopig.";;"Double";"% van totale CO2 emissie";"2";"Impossible"
+"BronTechniek"
+Key;Title;Description
+"T001028 ";"Totaal energiebronnen";"Het totaal van alle energiebronnen van hernieuwbare energie."
+"E006587 ";"Waterkracht";"Energie, opgewekt met behulp van vallend of stromend water."
+"E006588 ";"Totaal windenergie";"Energie, opgewekt met een windmolen of windturbine.
+Windmolens staan op land, in binnenwateren of op zee. Windmolens in binnenwateren worden gerekend bij windenergie op land."
+"E006637 ";"Windenergie op land";"Windenergie afkomstig van windmolens op land.
+
+Ook de windmolens geplaatst in binnenwateren, zoals het IJsselmeer, vallen hieronder."
+"E006638 ";"Windenergie op zee";"Energie afkomstig van windmolens op zee.
+
+In het najaar van 2006 is het eerste windpark op zee in gebruik genomen."
+"E006589 ";"Totaal zonne-energie";"Zonnestraling gebruikt voor de productie van warm water of elektriciteit door zonnecollectoren of zonnecellen.
+Zonne-energie die direct wordt benut en niet actief wordt verplaatst door een systeem (passieve zonne-energie) wordt niet meegenomen.
+
+Voorbeelden van passieve zonne-energie zijn verwarming van een gebouw of kas door de zon via een raam."
+"E006590 ";"Zonnestroom";"Zonnestraling omgezet in elektriciteit."
+"E006591 ";"Zonnewarmte";"Zonnestraling omgezet in warmte."
+"E006594 ";"Totaal aardwarmte en bodemenergie";"Aardwarmte en bodemwarmte is alle energie die afkomstig is van onder het vaste aardoppervlak.
+
+Er wordt onderscheid gemaakt in aardwarmte en bodemwarmte. Bij aardwarmte gaat het om warmte afkomstig van een diepte van meer dan 500 meter; bij bodemwarmte van een diepte tot en met 500 meter.
+"
+"E006595 ";"Aardwarmte";"Aardwarmte is bodemenergie die afkomstig is van een diepte van meer dan 500 meter.
+
+Bodemenergie beneden deze diepte is afkomstig van processen in het binnenste van de aarde. Ook bekend als diepe bodemenergie of geothermische energie. Aardwarmte wordt doorgaans benut met behulp van een warmtewisselaar. Een warmtewisselaar is een apparaat waarin twee stromen samenkomen met verschillende temperaturen waarbij warmteoverdracht plaatsvindt van de stroom met de hoge temperatuur naar de stroom met de lage temperatuur. Een warmtewisselaar heeft in tegenstelling tot een warmtepomp heel weinig hulpenergie nodig.
+"
+"E006596 ";"Totaal bodemenergie";"Warmte afkomstig van uitwisseling van energie met de atmosfeer.
+
+Bodemenergie staat ook bekend als ondiepe bodemenergie en/of warmte/koudeopslag."
+"E006651 ";"Bodemwarmte, totaal";"Bodemenergie in de vorm van warmte. Het gaat om warmte uit de bodem tot en met een diepte van 500 meter en is afkomstig van uitwisseling van energie met de atmosfeer.
+
+Bodemwarmte staat ook bekend als ondiepe bodemenergie en/of warmte/koudeopslag en wordt in de meeste gevallen met tussenschakeling van een warmtepomp benut.
+"
+"E006597 ";"Bodemwarmte, warmtepompen";"Bodemenergie in de vorm van warmte, benut met behulp van warmtepompen.
+
+Een warmtepomp is een apparaat waarmee warmte op een lage temperatuur door toevoer van hulp-energie (vaak elektriciteit) wordt omgezet in warmte bij hoge temperatuur. De werking komt overeen met die van een koelkast. Ook daar wordt warmte van lage temperatuur (in de koelkast) omgezet naar warmte van hoge temperatuur (buiten de koelkast)."
+"E006654 ";"Bodemwarmte, zonder warmtepompen";"Bodemenergie in de vorm van warmte, benut zonder de hulp van warmtepompen.
+
+Vaak gaat het om voorverwarming van ventilatielucht."
+"E006598 ";"Bodemkoude";"Bodemenergie in de vorm van koude.
+
+Het gaat hierbij vaak om het oppompen van koud water voor de koeling van gebouwen, zonder gebruik te maken van een (omkeerbare) warmtepomp."
+"E006656 ";"Buitenluchtwarmte";"Warmte uit de buitenlucht.
+
+Deze wordt benut voor verwarming van woningen en utiliteitsgebouwen door gebruik te maken van een warmtepomp. Een warmtepomp is een apparaat waarmee warmte op een lage temperatuur door toevoer van hulp-energie (vaak elektriciteit) wordt omgezet in warmte bij hoge temperatuur. De werking komt overeen met die van een koelkast. Ook daar wordt warmte van lage temperatuur (in de koelkast) omgezet naar warmte van hoge temperatuur (buiten de koelkast).
+"
+"E006566 ";"Totaal biomassa";"Plantaardig of dierlijk materiaal van recente oorsprong in gebruik voor productie van energie.
+
+Voorbeelden zijn hout, mest en afval uit de voedselverwerkende industrie."
+"E006661 ";"Afvalverbrandingsinstallaties";"Het verbranden van afval door afvalverwerkingsinstallaties.
+
+Alleen de energie geproduceerd door het verbranden van het deel van het afval dat van planten en dieren afkomstig is telt mee bij de hernieuwbare energie."
+"E006662 ";"Bij- en meestoken biomassa in centrales";"Bij- en meestoken van biomassa in elektriciteitscentrales.
+
+Een voorbeeld is het meestoken van vaste biomassa in steenkolencentrales. Het gaat hierbij vaak om houtpellets. Pellets zijn geperste brokjes hout."
+"E006664 ";"Totaal biomassa huishoudens";"Het verbranden van hout binnen huishoudens door middel van een houtkachel en het verbruik van houtskool.
+"
+"E006665 ";"Biomassa huishoudens, openhaarden";"Het verbruik van hout door huishoudens in een openhaard.
+"
+"E006666 ";"Biomassa huishoudens, inzethaarden";"Het verbruik van hout door huishoudens in een inzethaard.
+
+Inzethaard: Afsluitbare houtgestookte inbouw-kachel."
+"E006667 ";"Biomassa huishoudens, houtkachels";"Het verbruik van hout door huishoudens in een vrijstaande houtkachel."
+"E007204 ";"Biomassa huishoudens, pelletkachels";"Het verbruik van hout door huishoudens in een vrijstaande pelletkachel. "
+"E006668 ";"Biomassa huishoudens, houtskoolverbruik";"Het verbruik van houtskool door huishoudens. Het betreft hier vooral het verbruik voor de barbecue.
+
+Het vermeden verbruik van fossiele energie en de vermeden emissies van CO2 door het verbruik van houtskool zijn nihil."
+"E006669 ";"Totaal biomassaketels bedrijven";"Het verbranden van vaste en vloeibare biomassa voor decentrale elektriciteits- en warmteproductie.
+
+Voorbeelden zijn verbranding van hout en papierslib."
+"E006670 ";"Biomassaketels bedrijven, WKK";"Verbranden van vaste en vloeibare biomassa in biomassaketels voor decentrale elektriciteitsproductie al dan niet in combinatie met warmteproductie.
+
+De afkorting WKK staat voor warmte-krachtkoppeling: de gecombineerde opwekking van elektriciteit (kracht) en warmte.
+
+In deze categorie zijn ook enkele installaties opgenomen die alleen elektriciteit produceren. Het meestoken van biomassa in kolencentrales valt niet onder deze categorie; zie hiervoor 'Bij- en meestoken biomassa in centrales'.
+"
+"E006671 ";"Biomassaketels bedrijven, alleen warmte";"Het verbranden van vaste en vloeibare biomassa uitsluitend voor warmteproductie.
+
+Het betreft meestal houtkachels en houtketels bij bedrijven die warmte opwekken.
+"
+"E006583 ";"Totaal biogas";"Gas ontstaan door vergisting van organisch materiaal.
+
+Voorbeelden daarvan zijn slib uit afvalwaterzuivering, gestort afval(stortgas), groente, fruit en tuinafval (GFT), mest, mais en plantaardige reststromen uit de landbouw, agro-industrie en handel."
+"E006673 ";"Biogas uit stortplaatsen";"Uit het organische deel van gestort afval ontstaat stortgas. Een deel hiervan wordt nuttig gebruikt."
+"E006674 ";"Biogas rioolwaterzuiveringsinstallaties";"Actieve vergisting van organisch materiaal in rioolwaterzuiveringsinstallaties."
+"E006675 ";"Biogas, co-vergisting van mest";"Vergisting van mest in combinatie met ander plantaardig materiaal.
+
+Vaak maar niet altijd uitgevoerd door landbouwbedrijven. Tot en met 2004 opgenomen bij 'Overige biogas'. Vergisting van alleen mest (monovergisting) valt ook hieronder."
+"E006586 ";"Overig biogas";"Het gaat hierbij voornamelijk om vergisting van afval van plantaardige oorsprong in de industrie en om vergisting van groente- fruit- en tuinafval (GFT).
+
+Tot en met 2004 inclusief 'Biogas, co-vergisting van mest'."
+"E006677 ";"Vloeibare biotransportbrandstof, totaal";"Totaal vloeibare biotransportbrandstoffen: Brandstoffen gemaakt uit plantaardig of dierlijk materiaal voor vervoer en mobiele werktuigen.
+
+Het gaat hierbij om de biobrandstoffen die worden verkocht op de Nederlandse markt, veelal bijgemengd bij gewone benzine en diesel.
+
+In deze tabel worden vanaf 2011 biobrandstoffen uitgesloten als ze niet voldoen aan de duurzaamheidscriteria uit de EU-Richtlijn Hernieuwbare Energie. Of er is voldaan aan de criteria wordt bepaald op basis van informatie van de Nederlandse Emissie-autoriteit (NEa). In de StatLine tabel 'Biomassa, verbruik per techniek' worden daarentegen alle biobrandstoffen meegenomen. Daarnaast telt in deze tabel de bunkering van biobrandstoffen door de luchtvaart (vanaf 2021) en de scheepvaart (vanaf 2025) mee als verbruik. Daardoor kan de verbruikte hoeveelheid biobrandstof in deze tabel afwijken van de verbruikte hoeveelheid in de andere tabel.
+
+Vloeibare biotransportbrandstoffen voor het wegverkeer vallen in deze tabel onder de energietoepassing 'vervoer'. Vloeibare biotransportbrandstoffen voor mobiele werktuigen in de bouw en de landbouw vallen in deze tabel onder de energietoepassing 'warmte'. Deze indeling komt voort uit de EU-richtlijn Hernieuwbare Energie."
+"E006678 ";"Biobenzine";"Biobrandstoffen die geschikt zijn om te gebruiken in benzinemotoren, meestal na bijmenging in gewone benzine. Een veel gebruikte vorm van biobenzine is bio-ethanol."
+"E006679 ";"Biodiesel";"Biobrandstoffen die geschikt zijn om te gebruiken in dieselmotoren, meestal na bijmenging in gewone diesel. HVO (hydrotreated vegetable oil) valt ook onder biodiesel."
+"E007020 ";"Biokerosine";"Kerosine gemaakt uit plantaardig of dierlijk materiaal. Ook wel bekend als sustainable aviation fuels (SAF) indien de brandstof op milieuvriendelijk wijze is gemaakt, in overeenstemming met Europese afspraken over duurzaamheid biobrandstoffen."
+"Energietoepassingen"
+Key;Title;Description
+"E007022 ";"Totaal energietoepassingen";""
+"E006607 ";"Elektriciteit";"Stroom van elektronen die wordt gebruikt om bijvoorbeeld lampen te laten branden of wasmachines te laten draaien. Elektronen zijn elementaire deeltjes in een atoom met een negatieve lading, die door een spanningsverschil gaan stromen."
+"E006608 ";"Warmte";"Alle verbruik van energie anders dan voor elektriciteit en vervoer.
+In de praktijk gaat het vooral om warmte, maar het kan ook gaan om het verbruik van energie voor de aandrijving van machines, zoals bijvoorbeeld tractoren, vissersboten en mobiele werktuigen in de bouw."
+"E007028 ";"Vervoer";"Vervoer over weg, spoor, water en lucht.
+Het gebruik van brandstoffen in vissersboten, tractoren en mobiele werktuigen in de bouw valt niet onder vervoer, maar onder warmte. Dit volgt uit definities in internationale energiestatistieken."
+"Perioden"
+Key;Title;Description;Status
+"1990JJ00";"1990";"";"Definitief"
+"1991JJ00";"1991";"";"Definitief"
+"1992JJ00";"1992";"";"Definitief"
+"1993JJ00";"1993";"";"Definitief"
+"1994JJ00";"1994";"";"Definitief"
+"1995JJ00";"1995";"";"Definitief"
+"1996JJ00";"1996";"";"Definitief"
+"1997JJ00";"1997";"";"Definitief"
+"1998JJ00";"1998";"";"Definitief"
+"1999JJ00";"1999";"";"Definitief"
+"2000JJ00";"2000";"";"Definitief"
+"2001JJ00";"2001";"";"Definitief"
+"2002JJ00";"2002";"";"Definitief"
+"2003JJ00";"2003";"";"Definitief"
+"2004JJ00";"2004";"";"Definitief"
+"2005JJ00";"2005";"";"Definitief"
+"2006JJ00";"2006";"";"Definitief"
+"2007JJ00";"2007";"";"Definitief"
+"2008JJ00";"2008";"";"Definitief"
+"2009JJ00";"2009";"";"Definitief"
+"2010JJ00";"2010";"";"Definitief"
+"2011JJ00";"2011";"";"Definitief"
+"2012JJ00";"2012";"";"Definitief"
+"2013JJ00";"2013";"";"Definitief"
+"2014JJ00";"2014";"";"Definitief"
+"2015JJ00";"2015";"";"Definitief"
+"2016JJ00";"2016";"";"Definitief"
+"2017JJ00";"2017";"";"Definitief"
+"2018JJ00";"2018";"";"Definitief"
+"2019JJ00";"2019";"";"Definitief"
+"2020JJ00";"2020";"";"Definitief"
+"2021JJ00";"2021";"";"Definitief"
+"2022JJ00";"2022";"";"Definitief"
+"2023JJ00";"2023";"";"Definitief"
+"2024JJ00";"2024";"Nader voorlopige cijfers";"NaderVoorlopig"
+"2025JJ00";"2025";"Nader voorlopige cijfers";"NaderVoorlopig"
