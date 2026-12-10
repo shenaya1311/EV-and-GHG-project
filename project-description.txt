@@ -1,0 +1,40 @@
+This project aimed to find out how electric vehicles contributed to reducing greenhouse gas (GHG) emissions and fossil fuel consumption over the period 2020-2025.
+
+1. Data source
+The data used within this project was acquired through the open data StatLine website of the Centraal Bureau voor de Statistiek (CBS) in the Netherlands. Some datasets contain temporary numbers, so the plotted data might not be representative of real-life measures.
+Relevant data was downloaded from the CBS website where the typed dataset was chosen as this data is reported to be graph-ready. Nevertheless, some cleaning of the data prior to plotting had to be done.
+
+2. Data processing
+Three datasets of file type csv were used, identified according to their number.
+
+Table 84918NED
+This dataset includes information on the amount of fossil fuel consumption and the amount of CO2 emissions avoided through using renewable energy sources produced within the Netherlands as an energy source for traffic.
+For this table, only data on the total renewable energy and the various bio-energies were required. The remaining renewable energy sources contained missing values for the consumption and emission columns; these rows were therefore dropped. Next, the “period” column was stripped and turned into numeric years. Afterward, descriptions for each renewable energy source were added through merging the data with another file which contained this data.
+
+Table 85437NED
+Within this dataset, the amount of emission of GHG from person vehicles in traffic is reported.
+The table contained no missing values; the “period” column was cleaned as described above. Similarly, the descriptions found in the metadata file were added to the DataFrame by merging.
+
+Table 86361NED
+This dataset reports the number of registered passenger vehicles in the Netherlands. This includes vehicles of type fossil fuel, electric, and hybrid.
+Table 85437NED holds data on the vehicle type “personenauto’s”, whose description shows the numbers to include passenger vehicles and camper vehicles. These were separate data in table 86361NED and were added together in a new column. Missing values in table 86361NED for campers were filled with 0. Likewise, procedures for the period column and the descriptions were performed.
+
+All the clean datasets were saved as “complete_data_TABLE-ID” files.
+
+4. Data visualization
+To keep data analysis and visualization separate, GitHub’s branching technique was used. All plots were made in the side-branch “visualization”, and after completion were merged with the main branch. All the plots can be found in the directory named “results”.
+To visualize the data, the library Seaborn was used. Seaborn uses the matplotlib library to plot data, which offers a … Additionally, since most of the data used was in the long form format, this was easier to plot with Seaborn, as this library …
+Three Python scripts (vehicles_plot.py, EV_GHG_ploy.py, RE_fossil_plot.py) were used in plotting. These contain functions such as sns.lineplot, sns.relplot, and sns.histplot. To style the graphs and the legends, matplotlib functions were used, such as plt.legend and plt.subplots.
+Additionally, the data in table 85437NED showed a large numerical range posing issues for plotting onto a single graph. The data was normalized with min-max normalization, ensuring all gases fall within a range of 0–100%.
+In addition, to plot the different effects of electric vehicles and fossil fuel vehicles, separate DataFrames were made and combined using concat, wherein FEV, HEV and PHEV were taken as electric vehicles and the remaining fuel types as fossil fuel. The data was then grouped by “period” and “fuel_type” and summed.
+
+5. Results and conclusion
+The number of electric vehicles (FEV, HEV and PHEV) increased while the number of benzine and diesel vehicles decreased, and midway through 2024-2025, HEV vehicles surpassed diesel vehicles in numbers. GHG emissions showed a change through a decrease in NOx, CO and elemental carbon, while the remaining gases saw an increase before decreasing around 2024 and 2025. N2O and CH4 exhibited this around 2023. Together, these observations display a trend between the adoption of electric vehicles and the decreasing amount of emissions, where the turnover and the emission reduction between 2024 and 2025 seem noteworthy causes. However, this reduction might also come through utilization of renewable energy sources, such as biofuels. An increase is found at a similar time for fossil fuel consumption and CO2 emissions. Considering these numbers indicate the amount of fossil fuel consumption and CO2 emissions not having been generated, as the use of renewable energy sources was employed, this could also contribute to the GHG reduction.
+
+6. Limits and critical analysis
+Limits
+Although GHG and fossil fuel emissions showed a decrease between 2020 and 2025, this reduction cannot be attributed solely to the increase in electric vehicles, as biofuel data showed some effect. Furthermore, this project only studied the traffic sector while other sectors have also been shown to be major contributors, such as industry and agriculture.  This makes it difficult to conclude the impact of electric vehicles on reducing GHG emissions. Furthermore, this study only focuses on studying data of previous years; it cannot predict the role electric vehicles will play long-term in reducing emissions.
+Critical analysis
+Descriptions were extracted from the metadata file using properties_dataset.py. However, these descriptions were written in Dutch and sometimes contained redundant text. This made plotting a clear and readable legend harder. Additional cleanup should have been done to keep a uniform language and have logical labels.
+
+Finally, the number of vehicles ranged up to 10^6; dividing and scaling this data during processing would have prevented additional calculations later on.
